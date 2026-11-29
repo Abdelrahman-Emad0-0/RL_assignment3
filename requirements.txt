@@ -1,0 +1,9 @@
+torch>=2.2
+gymnasium[classic-control]>=1.0
+numpy>=1.26
+wandb>=0.19.10
+wandb-workspaces>=0.1.12
+moviepy>=1.0
+matplotlib>=3.8
+pytest>=8.0
+scipy>=1.11

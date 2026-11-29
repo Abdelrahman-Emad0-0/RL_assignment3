@@ -1,0 +1,19 @@
+{
+  "CartPole-v1": {
+    "memory_size": 200000
+  },
+  "Acrobot-v1": {
+    "gamma": 0.999,
+    "eps_decay": 1000,
+    "lr": 0.0001,
+    "memory_size": 2000,
+    "batch_size": 256
+  },
+  "MountainCar-v0": {
+    "gamma": 0.995,
+    "eps_decay": 3000,
+    "lr": 0.01,
+    "memory_size": 50000,
+    "batch_size": 32
+  }
+}

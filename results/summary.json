@@ -1,0 +1,5399 @@
+{
+  "baseline": {
+    "CartPole-v1": {
+      "dqn": {
+        "seeds": 5,
+        "train_time_s": 160.64229979515076,
+        "train_time_std": 8.641561228201285,
+        "test_mean_duration": 499.382,
+        "test_std_duration": 13.805074284479604,
+        "test_median_duration": 500.0,
+        "test_min_duration": 191,
+        "test_max_duration": 500,
+        "success": 499,
+        "episodes_tested": 500,
+        "final_test_mean_duration": 395.246,
+        "final_test_std_duration": 128.6525922164027,
+        "final_success": 300,
+        "per_seed_test_mean": [
+          496.91,
+          500.0,
+          500.0,
+          500.0,
+          500.0
+        ],
+        "per_seed_test_std": [
+          30.74511180659456,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_seed_final_mean": [
+          250.33,
+          500.0,
+          225.9,
+          500.0,
+          500.0
+        ],
+        "eval_swing_second_half": 0.3117764590229453,
+        "late_eval_sd": 160.15212384467398,
+        "seeds_fell_after_learning": 3,
+        "seeds_reached": 5,
+        "steps_to_learn": [
+          30000,
+          60000,
+          null,
+          60000,
+          55000
+        ],
+        "seeds_learned": 4,
+        "mean_steps_to_learn": 51250.0,
+        "mean_q_last_quarter": 59.18749301534857,
+        "per_seed_mean_q_last_quarter": [
+          61.06762754463347,
+          58.42043772805615,
+          58.85034931434776,
+          57.17828985057413,
+          60.420760639131345
+        ],
+        "updates": [
+          59001,
+          59001,
+          59001,
+          59001,
+          59001
+        ],
+        "time_per_1000_updates_s": 2.7227046964483783
+      },
+      "ddqn": {
+        "seeds": 5,
+        "train_time_s": 161.35466132164,
+        "train_time_std": 11.011659400658734,
+        "test_mean_duration": 500.0,
+        "test_std_duration": 0.0,
+        "test_median_duration": 500.0,
+        "test_min_duration": 500,
+        "test_max_duration": 500,
+        "success": 500,
+        "episodes_tested": 500,
+        "final_test_mean_duration": 384.358,
+        "final_test_std_duration": 192.6598397071896,
+        "final_success": 343,
+        "per_seed_test_mean": [
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0
+        ],
+        "per_seed_test_std": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_seed_final_mean": [
+          500.0,
+          23.5,
+          500.0,
+          398.29,
+          500.0
+        ],
+        "eval_swing_second_half": 0.3317185840293179,
+        "late_eval_sd": 95.34203313405888,
+        "seeds_fell_after_learning": 3,
+        "seeds_reached": 5,
+        "steps_to_learn": [
+          55000,
+          40000,
+          55000,
+          null,
+          50000
+        ],
+        "seeds_learned": 4,
+        "mean_steps_to_learn": 50000.0,
+        "mean_q_last_quarter": 57.320177553099356,
+        "per_seed_mean_q_last_quarter": [
+          60.498666157088884,
+          64.64469939379224,
+          53.06023751078704,
+          53.433022422856,
+          54.964262280972655
+        ],
+        "updates": [
+          59001,
+          59001,
+          59001,
+          59001,
+          59001
+        ],
+        "time_per_1000_updates_s": 2.734778415986848
+      }
+    },
+    "Acrobot-v1": {
+      "dqn": {
+        "seeds": 5,
+        "train_time_s": 158.1293514251709,
+        "train_time_std": 8.705987515305265,
+        "test_mean_duration": 128.522,
+        "test_std_duration": 124.14724127422244,
+        "test_median_duration": 83.0,
+        "test_min_duration": 63,
+        "test_max_duration": 500,
+        "success": 452,
+        "episodes_tested": 500,
+        "final_test_mean_duration": 196.788,
+        "final_test_std_duration": 184.15651782111865,
+        "final_success": 366,
+        "per_seed_test_mean": [
+          83.88,
+          81.52,
+          83.88,
+          158.75,
+          234.58
+        ],
+        "per_seed_test_std": [
+          18.95060948887924,
+          16.41431082927334,
+          25.0248996001982,
+          144.41075964068605,
+          191.30181285079343
+        ],
+        "per_seed_final_mean": [
+          85.9,
+          81.52,
+          81.94,
+          500.0,
+          234.58
+        ],
+        "eval_swing_second_half": 0.32471415624656896,
+        "late_eval_sd": 45.14205478044272,
+        "seeds_fell_after_learning": 1,
+        "seeds_reached": 3,
+        "steps_to_learn": [
+          45000,
+          40000,
+          55000,
+          null,
+          null
+        ],
+        "seeds_learned": 3,
+        "mean_steps_to_learn": 46666.666666666664,
+        "mean_q_last_quarter": -43.54235197703578,
+        "per_seed_mean_q_last_quarter": [
+          -37.646437030036815,
+          -39.74820252872668,
+          -45.7773853445466,
+          -51.10116189750651,
+          -43.43857308436231
+        ],
+        "updates": [
+          59001,
+          59001,
+          59001,
+          59001,
+          59001
+        ],
+        "time_per_1000_updates_s": 2.6801130730864036
+      },
+      "ddqn": {
+        "seeds": 5,
+        "train_time_s": 165.68666019439698,
+        "train_time_std": 10.502735225001238,
+        "test_mean_duration": 86.408,
+        "test_std_duration": 35.83212993948308,
+        "test_median_duration": 78.0,
+        "test_min_duration": 62,
+        "test_max_duration": 500,
+        "success": 498,
+        "episodes_tested": 500,
+        "final_test_mean_duration": 168.09,
+        "final_test_std_duration": 168.88602636097517,
+        "final_success": 398,
+        "per_seed_test_mean": [
+          99.91,
+          83.39,
+          87.21,
+          80.65,
+          80.88
+        ],
+        "per_seed_test_std": [
+          66.92579398109521,
+          16.342518165815207,
+          31.248454361776044,
+          15.198930883453611,
+          14.502606662252134
+        ],
+        "per_seed_final_mean": [
+          500.0,
+          85.08,
+          93.84,
+          80.65,
+          80.88
+        ],
+        "eval_swing_second_half": 0.2817379362088925,
+        "late_eval_sd": 103.26481221128984,
+        "seeds_fell_after_learning": 3,
+        "seeds_reached": 5,
+        "steps_to_learn": [
+          null,
+          60000,
+          40000,
+          35000,
+          25000
+        ],
+        "seeds_learned": 4,
+        "mean_steps_to_learn": 40000.0,
+        "mean_q_last_quarter": -44.36838724878754,
+        "per_seed_mean_q_last_quarter": [
+          -43.87973744965131,
+          -45.985246567735366,
+          -41.221387054279305,
+          -46.17409386466415,
+          -44.58147130760759
+        ],
+        "updates": [
+          59001,
+          59001,
+          59001,
+          59001,
+          59001
+        ],
+        "time_per_1000_updates_s": 2.8082008812460293
+      }
+    },
+    "MountainCar-v0": {
+      "dqn": {
+        "seeds": 5,
+        "train_time_s": 391.84646649360656,
+        "train_time_std": 3.6981032945038446,
+        "test_mean_duration": 135.238,
+        "test_std_duration": 46.310099935111346,
+        "test_median_duration": 107.0,
+        "test_min_duration": 83,
+        "test_max_duration": 200,
+        "success": 350,
+        "episodes_tested": 500,
+        "final_test_mean_duration": 136.934,
+        "final_test_std_duration": 45.35603205748933,
+        "final_success": 350,
+        "per_seed_test_mean": [
+          102.56,
+          100.04,
+          107.45,
+          166.14,
+          200.0
+        ],
+        "per_seed_test_std": [
+          6.956033352421478,
+          6.913638694638302,
+          17.841174288706448,
+          45.61425654332207,
+          0.0
+        ],
+        "per_seed_final_mean": [
+          109.04,
+          102.04,
+          107.45,
+          166.14,
+          200.0
+        ],
+        "eval_swing_second_half": 0.1298803794877322,
+        "late_eval_sd": 13.23871283673086,
+        "seeds_fell_after_learning": 0,
+        "seeds_reached": 3,
+        "steps_to_learn": [
+          110000,
+          105000,
+          90000,
+          null,
+          null
+        ],
+        "seeds_learned": 3,
+        "mean_steps_to_learn": 101666.66666666667,
+        "mean_q_last_quarter": -38.47664815850851,
+        "per_seed_mean_q_last_quarter": [
+          -33.6976870129359,
+          -33.92037302161348,
+          -32.12636259252273,
+          -44.622647191162855,
+          -48.01617097430759
+        ],
+        "updates": [
+          59504,
+          59504,
+          59504,
+          59504,
+          59504
+        ],
+        "time_per_1000_updates_s": 6.585212195711323
+      },
+      "ddqn": {
+        "seeds": 5,
+        "train_time_s": 444.0090244293213,
+        "train_time_std": 11.317331602728611,
+        "test_mean_duration": 102.318,
+        "test_std_duration": 12.542283524143441,
+        "test_median_duration": 104.0,
+        "test_min_duration": 83,
+        "test_max_duration": 175,
+        "success": 500,
+        "episodes_tested": 500,
+        "final_test_mean_duration": 125.908,
+        "final_test_std_duration": 32.734500698804005,
+        "final_success": 457,
+        "per_seed_test_mean": [
+          107.3,
+          100.27,
+          101.09,
+          98.49,
+          104.44
+        ],
+        "per_seed_test_std": [
+          21.82361106691558,
+          7.141225385044223,
+          8.364323044933164,
+          7.854291820399851,
+          8.828725842385184
+        ],
+        "per_seed_final_mean": [
+          142.58,
+          131.41,
+          114.62,
+          136.49,
+          104.44
+        ],
+        "eval_swing_second_half": 0.15139234478830765,
+        "late_eval_sd": 17.167081791067453,
+        "seeds_fell_after_learning": 1,
+        "seeds_reached": 5,
+        "steps_to_learn": [
+          95000,
+          90000,
+          105000,
+          90000,
+          120000
+        ],
+        "seeds_learned": 5,
+        "mean_steps_to_learn": 100000.0,
+        "mean_q_last_quarter": -31.917361980817947,
+        "per_seed_mean_q_last_quarter": [
+          -32.13872995866516,
+          -29.778402296778275,
+          -32.286420045538364,
+          -28.752615013216154,
+          -36.63064258989178
+        ],
+        "updates": [
+          59504,
+          59504,
+          59504,
+          59504,
+          59504
+        ],
+        "time_per_1000_updates_s": 7.461834909070336
+      }
+    }
+  },
+  "sweep": {
+    "CartPole-v1": {
+      "gamma": [
+        {
+          "value": 0.95,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 167.72500305175782,
+          "train_time_std": 13.74038478403168,
+          "test_mean_duration": 328.758,
+          "test_std_duration": 128.4113368671162,
+          "test_median_duration": 269.0,
+          "test_min_duration": 140,
+          "test_max_duration": 500,
+          "success": 152,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 237.136,
+          "final_test_std_duration": 195.63906947233215,
+          "final_success": 151,
+          "per_seed_test_mean": [
+            228.89,
+            500.0,
+            241.4,
+            233.8,
+            439.7
+          ],
+          "per_seed_test_std": [
+            49.509169857714234,
+            0.0,
+            57.183039443527306,
+            48.66353871226382,
+            78.12905989451045
+          ],
+          "per_seed_final_mean": [
+            100.43,
+            500.0,
+            94.12,
+            51.43,
+            439.7
+          ],
+          "eval_swing_second_half": 0.14997857740344117,
+          "late_eval_sd": null,
+          "seeds_fell_after_learning": 0,
+          "seeds_reached": 1,
+          "steps_to_learn": [
+            null,
+            60000,
+            null,
+            null,
+            null
+          ],
+          "seeds_learned": 1,
+          "mean_steps_to_learn": 60000.0,
+          "mean_q_last_quarter": 18.418711930593606,
+          "per_seed_mean_q_last_quarter": [
+            18.119681041116902,
+            18.594600710958883,
+            18.459106155627136,
+            18.19196096299372,
+            18.728210782271393
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.842748479716578
+        },
+        {
+          "value": 0.99,
+          "is_baseline": true,
+          "seeds": 5,
+          "train_time_s": 160.64229979515076,
+          "train_time_std": 8.641561228201285,
+          "test_mean_duration": 499.382,
+          "test_std_duration": 13.805074284479604,
+          "test_median_duration": 500.0,
+          "test_min_duration": 191,
+          "test_max_duration": 500,
+          "success": 499,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 395.246,
+          "final_test_std_duration": 128.6525922164027,
+          "final_success": 300,
+          "per_seed_test_mean": [
+            496.91,
+            500.0,
+            500.0,
+            500.0,
+            500.0
+          ],
+          "per_seed_test_std": [
+            30.74511180659456,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "per_seed_final_mean": [
+            250.33,
+            500.0,
+            225.9,
+            500.0,
+            500.0
+          ],
+          "eval_swing_second_half": 0.3117764590229453,
+          "late_eval_sd": 160.15212384467398,
+          "seeds_fell_after_learning": 3,
+          "seeds_reached": 5,
+          "steps_to_learn": [
+            30000,
+            60000,
+            null,
+            60000,
+            55000
+          ],
+          "seeds_learned": 4,
+          "mean_steps_to_learn": 51250.0,
+          "mean_q_last_quarter": 59.18749301534857,
+          "per_seed_mean_q_last_quarter": [
+            61.06762754463347,
+            58.42043772805615,
+            58.85034931434776,
+            57.17828985057413,
+            60.420760639131345
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.7227046964483783
+        },
+        {
+          "value": 0.999,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 159.6348359107971,
+          "train_time_std": 7.841809264339204,
+          "test_mean_duration": 495.908,
+          "test_std_duration": 40.77248503586701,
+          "test_median_duration": 500.0,
+          "test_min_duration": 78,
+          "test_max_duration": 500,
+          "success": 495,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 381.072,
+          "final_test_std_duration": 149.13496845475242,
+          "final_success": 283,
+          "per_seed_test_mean": [
+            479.54,
+            500.0,
+            500.0,
+            500.0,
+            500.0
+          ],
+          "per_seed_test_std": [
+            89.31454752726455,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "per_seed_final_mean": [
+            479.54,
+            493.12,
+            500.0,
+            159.33,
+            273.37
+          ],
+          "eval_swing_second_half": 0.29032342589564836,
+          "late_eval_sd": 95.84217395280595,
+          "seeds_fell_after_learning": 3,
+          "seeds_reached": 5,
+          "steps_to_learn": [
+            50000,
+            50000,
+            55000,
+            null,
+            null
+          ],
+          "seeds_learned": 3,
+          "mean_steps_to_learn": 51666.666666666664,
+          "mean_q_last_quarter": 93.69672178997502,
+          "per_seed_mean_q_last_quarter": [
+            94.00625063358281,
+            88.10692096923998,
+            87.26578527453827,
+            95.39173057412876,
+            103.7129214983853
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.7056293268045817
+        }
+      ],
+      "eps": [
+        {
+          "value": 1000,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 160.27018246650695,
+          "train_time_std": 10.87812223976761,
+          "test_mean_duration": 496.124,
+          "test_std_duration": 43.161378847298195,
+          "test_median_duration": 500.0,
+          "test_min_duration": 15,
+          "test_max_duration": 500,
+          "success": 496,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 339.922,
+          "final_test_std_duration": 193.632073572536,
+          "final_success": 296,
+          "per_seed_test_mean": [
+            500.0,
+            500.0,
+            500.0,
+            500.0,
+            480.62
+          ],
+          "per_seed_test_std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            94.94238042096902
+          ],
+          "per_seed_final_mean": [
+            87.38,
+            500.0,
+            131.61,
+            500.0,
+            480.62
+          ],
+          "eval_swing_second_half": 0.29678243695580725,
+          "late_eval_sd": 98.32435414315815,
+          "seeds_fell_after_learning": 3,
+          "seeds_reached": 5,
+          "steps_to_learn": [
+            50000,
+            55000,
+            null,
+            55000,
+            45000
+          ],
+          "seeds_learned": 4,
+          "mean_steps_to_learn": 51250.0,
+          "mean_q_last_quarter": 58.9733103357607,
+          "per_seed_mean_q_last_quarter": [
+            60.68931225981918,
+            54.08154147220397,
+            59.44212336708536,
+            62.48552837786529,
+            58.16804620182965
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.716397729979271
+        },
+        {
+          "value": 5000,
+          "is_baseline": true,
+          "seeds": 5,
+          "train_time_s": 160.64229979515076,
+          "train_time_std": 8.641561228201285,
+          "test_mean_duration": 499.382,
+          "test_std_duration": 13.805074284479604,
+          "test_median_duration": 500.0,
+          "test_min_duration": 191,
+          "test_max_duration": 500,
+          "success": 499,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 395.246,
+          "final_test_std_duration": 128.6525922164027,
+          "final_success": 300,
+          "per_seed_test_mean": [
+            496.91,
+            500.0,
+            500.0,
+            500.0,
+            500.0
+          ],
+          "per_seed_test_std": [
+            30.74511180659456,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "per_seed_final_mean": [
+            250.33,
+            500.0,
+            225.9,
+            500.0,
+            500.0
+          ],
+          "eval_swing_second_half": 0.3117764590229453,
+          "late_eval_sd": 160.15212384467398,
+          "seeds_fell_after_learning": 3,
+          "seeds_reached": 5,
+          "steps_to_learn": [
+            30000,
+            60000,
+            null,
+            60000,
+            55000
+          ],
+          "seeds_learned": 4,
+          "mean_steps_to_learn": 51250.0,
+          "mean_q_last_quarter": 59.18749301534857,
+          "per_seed_mean_q_last_quarter": [
+            61.06762754463347,
+            58.42043772805615,
+            58.85034931434776,
+            57.17828985057413,
+            60.420760639131345
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.7227046964483783
+        },
+        {
+          "value": 20000,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 158.53235416412355,
+          "train_time_std": 6.591027649239256,
+          "test_mean_duration": 338.832,
+          "test_std_duration": 134.1789841070501,
+          "test_median_duration": 308.5,
+          "test_min_duration": 33,
+          "test_max_duration": 500,
+          "success": 170,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 147.836,
+          "final_test_std_duration": 102.76616711739325,
+          "final_success": 0,
+          "per_seed_test_mean": [
+            248.02,
+            453.25,
+            276.23,
+            500.0,
+            216.66
+          ],
+          "per_seed_test_std": [
+            112.61793640446446,
+            71.09773203133838,
+            48.2505657997914,
+            0.0,
+            61.60977519842123
+          ],
+          "per_seed_final_mean": [
+            112.3,
+            97.95,
+            91.24,
+            346.37,
+            91.32
+          ],
+          "eval_swing_second_half": 0.1522865650349136,
+          "late_eval_sd": 72.03431281148049,
+          "seeds_fell_after_learning": 0,
+          "seeds_reached": 1,
+          "steps_to_learn": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "seeds_learned": 0,
+          "mean_steps_to_learn": null,
+          "mean_q_last_quarter": 77.25428672177654,
+          "per_seed_mean_q_last_quarter": [
+            76.85782730548712,
+            75.55624434814341,
+            76.53943571712023,
+            72.76334696726069,
+            84.55457927087123
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.686943512213751
+        }
+      ],
+      "lr": [
+        {
+          "value": 0.0001,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 139.74676175117492,
+          "train_time_std": 8.712507028171773,
+          "test_mean_duration": 326.274,
+          "test_std_duration": 82.61485897827339,
+          "test_median_duration": 307.0,
+          "test_min_duration": 194,
+          "test_max_duration": 500,
+          "success": 55,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 202.516,
+          "final_test_std_duration": 94.89997757639355,
+          "final_success": 31,
+          "per_seed_test_mean": [
+            332.26,
+            303.64,
+            427.79,
+            302.87,
+            264.81
+          ],
+          "per_seed_test_std": [
+            44.229316069774356,
+            65.40665409574166,
+            89.68503721357314,
+            49.655343116325355,
+            46.94202701204966
+          ],
+          "per_seed_final_mean": [
+            261.01,
+            140.27,
+            262.76,
+            170.35,
+            178.19
+          ],
+          "eval_swing_second_half": 0.052015837497500564,
+          "late_eval_sd": null,
+          "seeds_fell_after_learning": 0,
+          "seeds_reached": 0,
+          "steps_to_learn": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "seeds_learned": 0,
+          "mean_steps_to_learn": null,
+          "mean_q_last_quarter": 63.58832629018019,
+          "per_seed_mean_q_last_quarter": [
+            65.26607756333269,
+            64.33065694451662,
+            63.8111257139032,
+            63.930773921342336,
+            60.60299730780612
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.368549037324366
+        },
+        {
+          "value": 0.001,
+          "is_baseline": true,
+          "seeds": 5,
+          "train_time_s": 160.64229979515076,
+          "train_time_std": 8.641561228201285,
+          "test_mean_duration": 499.382,
+          "test_std_duration": 13.805074284479604,
+          "test_median_duration": 500.0,
+          "test_min_duration": 191,
+          "test_max_duration": 500,
+          "success": 499,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 395.246,
+          "final_test_std_duration": 128.6525922164027,
+          "final_success": 300,
+          "per_seed_test_mean": [
+            496.91,
+            500.0,
+            500.0,
+            500.0,
+            500.0
+          ],
+          "per_seed_test_std": [
+            30.74511180659456,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "per_seed_final_mean": [
+            250.33,
+            500.0,
+            225.9,
+            500.0,
+            500.0
+          ],
+          "eval_swing_second_half": 0.3117764590229453,
+          "late_eval_sd": 160.15212384467398,
+          "seeds_fell_after_learning": 3,
+          "seeds_reached": 5,
+          "steps_to_learn": [
+            30000,
+            60000,
+            null,
+            60000,
+            55000
+          ],
+          "seeds_learned": 4,
+          "mean_steps_to_learn": 51250.0,
+          "mean_q_last_quarter": 59.18749301534857,
+          "per_seed_mean_q_last_quarter": [
+            61.06762754463347,
+            58.42043772805615,
+            58.85034931434776,
+            57.17828985057413,
+            60.420760639131345
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.7227046964483783
+        },
+        {
+          "value": 0.005,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 166.58481321334838,
+          "train_time_std": 12.203121662396788,
+          "test_mean_duration": 441.748,
+          "test_std_duration": 119.22063787784396,
+          "test_median_duration": 500.0,
+          "test_min_duration": 21,
+          "test_max_duration": 500,
+          "success": 399,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 262.966,
+          "final_test_std_duration": 199.46719240015386,
+          "final_success": 199,
+          "per_seed_test_mean": [
+            213.53,
+            500.0,
+            500.0,
+            500.0,
+            495.21
+          ],
+          "per_seed_test_std": [
+            60.620203727800195,
+            0.0,
+            0.0,
+            0.0,
+            47.659898237407084
+          ],
+          "per_seed_final_mean": [
+            88.99,
+            500.0,
+            190.78,
+            39.85,
+            495.21
+          ],
+          "eval_swing_second_half": 0.25659916507337144,
+          "late_eval_sd": 181.33511010216748,
+          "seeds_fell_after_learning": 3,
+          "seeds_reached": 4,
+          "steps_to_learn": [
+            null,
+            60000,
+            null,
+            35000,
+            60000
+          ],
+          "seeds_learned": 3,
+          "mean_steps_to_learn": 51666.666666666664,
+          "mean_q_last_quarter": 70.15613665222713,
+          "per_seed_mean_q_last_quarter": [
+            72.76317126250107,
+            68.45971927661301,
+            68.48542283990602,
+            70.57149486288179,
+            70.5008750192338
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.8234235557591973
+        }
+      ],
+      "memory": [
+        {
+          "value": 2000,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 163.3168731212616,
+          "train_time_std": 7.324570766106696,
+          "test_mean_duration": 353.386,
+          "test_std_duration": 126.156985553714,
+          "test_median_duration": 303.0,
+          "test_min_duration": 132,
+          "test_max_duration": 500,
+          "success": 193,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 171.352,
+          "final_test_std_duration": 42.35870744014741,
+          "final_success": 0,
+          "per_seed_test_mean": [
+            223.41,
+            446.05,
+            329.2,
+            479.1,
+            289.17
+          ],
+          "per_seed_test_std": [
+            35.46973216701812,
+            104.49960526241236,
+            98.46806588940396,
+            82.83918155076137,
+            69.62988654306425
+          ],
+          "per_seed_final_mean": [
+            141.14,
+            184.63,
+            156.65,
+            214.61,
+            159.73
+          ],
+          "eval_swing_second_half": 0.11348209439170273,
+          "late_eval_sd": null,
+          "seeds_fell_after_learning": 0,
+          "seeds_reached": 0,
+          "steps_to_learn": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "seeds_learned": 0,
+          "mean_steps_to_learn": null,
+          "mean_q_last_quarter": 56.692867903589026,
+          "per_seed_mean_q_last_quarter": [
+            60.79067766284677,
+            50.983465981246084,
+            55.55677401504304,
+            58.46518223542004,
+            57.66823962338922
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.768035679416647
+        },
+        {
+          "value": 10000,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 102.36798462867736,
+          "train_time_std": 6.093651135195903,
+          "test_mean_duration": 500.0,
+          "test_std_duration": 0.0,
+          "test_median_duration": 500.0,
+          "test_min_duration": 500,
+          "test_max_duration": 500,
+          "success": 500,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 432.42,
+          "final_test_std_duration": 135.50269222417685,
+          "final_success": 400,
+          "per_seed_test_mean": [
+            500.0,
+            500.0,
+            500.0,
+            500.0,
+            500.0
+          ],
+          "per_seed_test_std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "per_seed_final_mean": [
+            500.0,
+            500.0,
+            162.1,
+            500.0,
+            500.0
+          ],
+          "eval_swing_second_half": 0.2893276963719323,
+          "late_eval_sd": 110.93316461411113,
+          "seeds_fell_after_learning": 3,
+          "seeds_reached": 5,
+          "steps_to_learn": [
+            20000,
+            50000,
+            25000,
+            60000,
+            45000
+          ],
+          "seeds_learned": 5,
+          "mean_steps_to_learn": 40000.0,
+          "mean_q_last_quarter": 62.025691020039766,
+          "per_seed_mean_q_last_quarter": [
+            68.69879642794719,
+            64.8346286801047,
+            58.677432627463794,
+            56.317295360095514,
+            61.600302004587675
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 1.7350211797880946
+        },
+        {
+          "value": 50000,
+          "is_baseline": true,
+          "seeds": 5,
+          "train_time_s": 160.64229979515076,
+          "train_time_std": 8.641561228201285,
+          "test_mean_duration": 499.382,
+          "test_std_duration": 13.805074284479604,
+          "test_median_duration": 500.0,
+          "test_min_duration": 191,
+          "test_max_duration": 500,
+          "success": 499,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 395.246,
+          "final_test_std_duration": 128.6525922164027,
+          "final_success": 300,
+          "per_seed_test_mean": [
+            496.91,
+            500.0,
+            500.0,
+            500.0,
+            500.0
+          ],
+          "per_seed_test_std": [
+            30.74511180659456,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "per_seed_final_mean": [
+            250.33,
+            500.0,
+            225.9,
+            500.0,
+            500.0
+          ],
+          "eval_swing_second_half": 0.3117764590229453,
+          "late_eval_sd": 160.15212384467398,
+          "seeds_fell_after_learning": 3,
+          "seeds_reached": 5,
+          "steps_to_learn": [
+            30000,
+            60000,
+            null,
+            60000,
+            55000
+          ],
+          "seeds_learned": 4,
+          "mean_steps_to_learn": 51250.0,
+          "mean_q_last_quarter": 59.18749301534857,
+          "per_seed_mean_q_last_quarter": [
+            61.06762754463347,
+            58.42043772805615,
+            58.85034931434776,
+            57.17828985057413,
+            60.420760639131345
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.7227046964483783
+        },
+        {
+          "value": 200000,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 158.69681973457335,
+          "train_time_std": 13.918553287141927,
+          "test_mean_duration": 500.0,
+          "test_std_duration": 0.0,
+          "test_median_duration": 500.0,
+          "test_min_duration": 500,
+          "test_max_duration": 500,
+          "success": 500,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 467.296,
+          "final_test_std_duration": 75.56621192040792,
+          "final_success": 413,
+          "per_seed_test_mean": [
+            500.0,
+            500.0,
+            500.0,
+            500.0,
+            500.0
+          ],
+          "per_seed_test_std": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "per_seed_final_mean": [
+            500.0,
+            500.0,
+            336.48,
+            500.0,
+            500.0
+          ],
+          "eval_swing_second_half": 0.31542207075467676,
+          "late_eval_sd": 152.450484146273,
+          "seeds_fell_after_learning": 2,
+          "seeds_reached": 5,
+          "steps_to_learn": [
+            30000,
+            60000,
+            null,
+            60000,
+            60000
+          ],
+          "seeds_learned": 4,
+          "mean_steps_to_learn": 52500.0,
+          "mean_q_last_quarter": 59.0282427263273,
+          "per_seed_mean_q_last_quarter": [
+            60.81522403730657,
+            58.4226677482419,
+            58.632283487837896,
+            56.91901978955584,
+            60.352018568694284
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.6897310170094295
+        }
+      ],
+      "batch": [
+        {
+          "value": 16,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 150.29750380516052,
+          "train_time_std": 10.75523047276627,
+          "test_mean_duration": 457.2,
+          "test_std_duration": 91.71926733244219,
+          "test_median_duration": 500.0,
+          "test_min_duration": 156,
+          "test_max_duration": 500,
+          "success": 401,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 318.044,
+          "final_test_std_duration": 187.4209755176832,
+          "final_success": 217,
+          "per_seed_test_mean": [
+            462.34,
+            500.0,
+            500.0,
+            500.0,
+            323.66
+          ],
+          "per_seed_test_std": [
+            98.5588372496348,
+            0.0,
+            0.0,
+            0.0,
+            94.8335615697312
+          ],
+          "per_seed_final_mean": [
+            342.32,
+            500.0,
+            184.94,
+            500.0,
+            62.96
+          ],
+          "eval_swing_second_half": 0.2928988119790068,
+          "late_eval_sd": 79.65511977746245,
+          "seeds_fell_after_learning": 1,
+          "seeds_reached": 4,
+          "steps_to_learn": [
+            50000,
+            60000,
+            null,
+            55000,
+            null
+          ],
+          "seeds_learned": 3,
+          "mean_steps_to_learn": 55000.0,
+          "mean_q_last_quarter": 60.57185549339209,
+          "per_seed_mean_q_last_quarter": [
+            60.42907401167017,
+            65.04588536684078,
+            55.91934445886006,
+            58.78544349034483,
+            62.679530139244605
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.5473721429325016
+        },
+        {
+          "value": 64,
+          "is_baseline": true,
+          "seeds": 5,
+          "train_time_s": 160.64229979515076,
+          "train_time_std": 8.641561228201285,
+          "test_mean_duration": 499.382,
+          "test_std_duration": 13.805074284479604,
+          "test_median_duration": 500.0,
+          "test_min_duration": 191,
+          "test_max_duration": 500,
+          "success": 499,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 395.246,
+          "final_test_std_duration": 128.6525922164027,
+          "final_success": 300,
+          "per_seed_test_mean": [
+            496.91,
+            500.0,
+            500.0,
+            500.0,
+            500.0
+          ],
+          "per_seed_test_std": [
+            30.74511180659456,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "per_seed_final_mean": [
+            250.33,
+            500.0,
+            225.9,
+            500.0,
+            500.0
+          ],
+          "eval_swing_second_half": 0.3117764590229453,
+          "late_eval_sd": 160.15212384467398,
+          "seeds_fell_after_learning": 3,
+          "seeds_reached": 5,
+          "steps_to_learn": [
+            30000,
+            60000,
+            null,
+            60000,
+            55000
+          ],
+          "seeds_learned": 4,
+          "mean_steps_to_learn": 51250.0,
+          "mean_q_last_quarter": 59.18749301534857,
+          "per_seed_mean_q_last_quarter": [
+            61.06762754463347,
+            58.42043772805615,
+            58.85034931434776,
+            57.17828985057413,
+            60.420760639131345
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.7227046964483783
+        },
+        {
+          "value": 256,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 213.77913784980774,
+          "train_time_std": 15.431503452691123,
+          "test_mean_duration": 470.442,
+          "test_std_duration": 59.03367374643051,
+          "test_median_duration": 500.0,
+          "test_min_duration": 337,
+          "test_max_duration": 500,
+          "success": 399,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 317.672,
+          "final_test_std_duration": 160.69779219391907,
+          "final_success": 189,
+          "per_seed_test_mean": [
+            499.7,
+            500.0,
+            352.51,
+            500.0,
+            500.0
+          ],
+          "per_seed_test_std": [
+            2.98496231131986,
+            0.0,
+            5.563263430757167,
+            0.0,
+            0.0
+          ],
+          "per_seed_final_mean": [
+            386.01,
+            475.35,
+            152.96,
+            173.46,
+            400.58
+          ],
+          "eval_swing_second_half": 0.2791636561099441,
+          "late_eval_sd": 114.35954488975543,
+          "seeds_fell_after_learning": 2,
+          "seeds_reached": 4,
+          "steps_to_learn": [
+            50000,
+            null,
+            null,
+            null,
+            null
+          ],
+          "seeds_learned": 1,
+          "mean_steps_to_learn": 50000.0,
+          "mean_q_last_quarter": 60.141747112575196,
+          "per_seed_mean_q_last_quarter": [
+            59.86657917059407,
+            55.05200946970192,
+            58.34237883079433,
+            64.17363086786213,
+            63.274137223923525
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 3.62331380569495
+        }
+      ]
+    },
+    "Acrobot-v1": {
+      "gamma": [
+        {
+          "value": 0.95,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 154.8962326526642,
+          "train_time_std": 6.9187084780521,
+          "test_mean_duration": 221.47,
+          "test_std_duration": 138.02219060716288,
+          "test_median_duration": 156.5,
+          "test_min_duration": 77,
+          "test_max_duration": 500,
+          "success": 420,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 370.868,
+          "final_test_std_duration": 160.23302585921545,
+          "final_success": 200,
+          "per_seed_test_mean": [
+            290.62,
+            384.71,
+            142.74,
+            142.84,
+            146.44
+          ],
+          "per_seed_test_std": [
+            133.7618615301088,
+            123.71768628615715,
+            24.379753895394433,
+            107.54680097520335,
+            21.26091249217681
+          ],
+          "per_seed_final_mean": [
+            500.0,
+            500.0,
+            207.9,
+            500.0,
+            146.44
+          ],
+          "eval_swing_second_half": 0.1342947575543214,
+          "late_eval_sd": null,
+          "seeds_fell_after_learning": 0,
+          "seeds_reached": 0,
+          "steps_to_learn": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "seeds_learned": 0,
+          "mean_steps_to_learn": null,
+          "mean_q_last_quarter": -17.234536525185888,
+          "per_seed_mean_q_last_quarter": [
+            -17.110148053095184,
+            -17.105126810547347,
+            -17.309678780102015,
+            -17.141971392466306,
+            -17.50575758971858
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.625315378598061
+        },
+        {
+          "value": 0.99,
+          "is_baseline": true,
+          "seeds": 5,
+          "train_time_s": 158.1293514251709,
+          "train_time_std": 8.705987515305265,
+          "test_mean_duration": 128.522,
+          "test_std_duration": 124.14724127422244,
+          "test_median_duration": 83.0,
+          "test_min_duration": 63,
+          "test_max_duration": 500,
+          "success": 452,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 196.788,
+          "final_test_std_duration": 184.15651782111865,
+          "final_success": 366,
+          "per_seed_test_mean": [
+            83.88,
+            81.52,
+            83.88,
+            158.75,
+            234.58
+          ],
+          "per_seed_test_std": [
+            18.95060948887924,
+            16.41431082927334,
+            25.0248996001982,
+            144.41075964068605,
+            191.30181285079343
+          ],
+          "per_seed_final_mean": [
+            85.9,
+            81.52,
+            81.94,
+            500.0,
+            234.58
+          ],
+          "eval_swing_second_half": 0.32471415624656896,
+          "late_eval_sd": 45.14205478044272,
+          "seeds_fell_after_learning": 1,
+          "seeds_reached": 3,
+          "steps_to_learn": [
+            45000,
+            40000,
+            55000,
+            null,
+            null
+          ],
+          "seeds_learned": 3,
+          "mean_steps_to_learn": 46666.666666666664,
+          "mean_q_last_quarter": -43.54235197703578,
+          "per_seed_mean_q_last_quarter": [
+            -37.646437030036815,
+            -39.74820252872668,
+            -45.7773853445466,
+            -51.10116189750651,
+            -43.43857308436231
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.6801130730864036
+        },
+        {
+          "value": 0.999,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 159.15667834281922,
+          "train_time_std": 8.198798010894851,
+          "test_mean_duration": 84.422,
+          "test_std_duration": 15.296663557782788,
+          "test_median_duration": 80.0,
+          "test_min_duration": 63,
+          "test_max_duration": 223,
+          "success": 500,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 99.832,
+          "final_test_std_duration": 79.2604048437806,
+          "final_success": 482,
+          "per_seed_test_mean": [
+            84.18,
+            87.7,
+            82.63,
+            82.98,
+            84.62
+          ],
+          "per_seed_test_std": [
+            14.004556401400226,
+            19.33054577605092,
+            14.427511913008425,
+            11.596533964939699,
+            15.536267247958888
+          ],
+          "per_seed_final_mean": [
+            88.89,
+            87.7,
+            87.77,
+            150.18,
+            84.62
+          ],
+          "eval_swing_second_half": 0.35263650714954464,
+          "late_eval_sd": 63.25040274418953,
+          "seeds_fell_after_learning": 1,
+          "seeds_reached": 5,
+          "steps_to_learn": [
+            60000,
+            50000,
+            45000,
+            50000,
+            60000
+          ],
+          "seeds_learned": 5,
+          "mean_steps_to_learn": 53000.0,
+          "mean_q_last_quarter": -57.10007003113658,
+          "per_seed_mean_q_last_quarter": [
+            -52.75833659290954,
+            -53.49171743940004,
+            -54.99089895160094,
+            -59.92160340344319,
+            -64.33779376832922
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.697525098605434
+        }
+      ],
+      "eps": [
+        {
+          "value": 1000,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 153.71192560195922,
+          "train_time_std": 15.233035113818493,
+          "test_mean_duration": 105.186,
+          "test_std_duration": 48.66871072876289,
+          "test_median_duration": 86.0,
+          "test_min_duration": 63,
+          "test_max_duration": 457,
+          "success": 500,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 260.036,
+          "final_test_std_duration": 203.199445629165,
+          "final_success": 294,
+          "per_seed_test_mean": [
+            86.08,
+            184.56,
+            82.16,
+            89.24,
+            83.89
+          ],
+          "per_seed_test_std": [
+            13.294119000520492,
+            51.47782435185077,
+            15.331483946441715,
+            23.16856491023991,
+            18.47749712488139
+          ],
+          "per_seed_final_mean": [
+            134.8,
+            500.0,
+            82.16,
+            496.12,
+            87.1
+          ],
+          "eval_swing_second_half": 0.28694479446035853,
+          "late_eval_sd": 87.80666479616988,
+          "seeds_fell_after_learning": 2,
+          "seeds_reached": 4,
+          "steps_to_learn": [
+            45000,
+            null,
+            60000,
+            45000,
+            50000
+          ],
+          "seeds_learned": 4,
+          "mean_steps_to_learn": 50000.0,
+          "mean_q_last_quarter": -42.50996911921291,
+          "per_seed_mean_q_last_quarter": [
+            -37.57325970033335,
+            -48.357184297211056,
+            -39.04620908451377,
+            -43.52995905880206,
+            -44.043233455204295
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.605242717953242
+        },
+        {
+          "value": 5000,
+          "is_baseline": true,
+          "seeds": 5,
+          "train_time_s": 158.1293514251709,
+          "train_time_std": 8.705987515305265,
+          "test_mean_duration": 128.522,
+          "test_std_duration": 124.14724127422244,
+          "test_median_duration": 83.0,
+          "test_min_duration": 63,
+          "test_max_duration": 500,
+          "success": 452,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 196.788,
+          "final_test_std_duration": 184.15651782111865,
+          "final_success": 366,
+          "per_seed_test_mean": [
+            83.88,
+            81.52,
+            83.88,
+            158.75,
+            234.58
+          ],
+          "per_seed_test_std": [
+            18.95060948887924,
+            16.41431082927334,
+            25.0248996001982,
+            144.41075964068605,
+            191.30181285079343
+          ],
+          "per_seed_final_mean": [
+            85.9,
+            81.52,
+            81.94,
+            500.0,
+            234.58
+          ],
+          "eval_swing_second_half": 0.32471415624656896,
+          "late_eval_sd": 45.14205478044272,
+          "seeds_fell_after_learning": 1,
+          "seeds_reached": 3,
+          "steps_to_learn": [
+            45000,
+            40000,
+            55000,
+            null,
+            null
+          ],
+          "seeds_learned": 3,
+          "mean_steps_to_learn": 46666.666666666664,
+          "mean_q_last_quarter": -43.54235197703578,
+          "per_seed_mean_q_last_quarter": [
+            -37.646437030036815,
+            -39.74820252872668,
+            -45.7773853445466,
+            -51.10116189750651,
+            -43.43857308436231
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.6801130730864036
+        },
+        {
+          "value": 20000,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 155.09535245895387,
+          "train_time_std": 5.7288528885949805,
+          "test_mean_duration": 148.6,
+          "test_std_duration": 125.26016126446588,
+          "test_median_duration": 90.0,
+          "test_min_duration": 63,
+          "test_max_duration": 500,
+          "success": 457,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 208.84,
+          "final_test_std_duration": 187.87749838658164,
+          "final_success": 356,
+          "per_seed_test_mean": [
+            84.67,
+            84.6,
+            267.95,
+            210.69,
+            95.09
+          ],
+          "per_seed_test_std": [
+            14.005038379097714,
+            17.43158053648607,
+            117.92738231640689,
+            184.53886826357206,
+            29.03656143554192
+          ],
+          "per_seed_final_mean": [
+            91.74,
+            84.6,
+            491.83,
+            210.69,
+            165.34
+          ],
+          "eval_swing_second_half": 0.2776995884933834,
+          "late_eval_sd": 28.73560596854063,
+          "seeds_fell_after_learning": 1,
+          "seeds_reached": 3,
+          "steps_to_learn": [
+            55000,
+            55000,
+            null,
+            null,
+            45000
+          ],
+          "seeds_learned": 3,
+          "mean_steps_to_learn": 51666.666666666664,
+          "mean_q_last_quarter": -48.128110577049675,
+          "per_seed_mean_q_last_quarter": [
+            -45.74394963532451,
+            -51.501024417427175,
+            -49.857885159151785,
+            -48.18898911463842,
+            -45.348704558706494
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.6286902333681437
+        }
+      ],
+      "lr": [
+        {
+          "value": 0.0001,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 136.22504982948303,
+          "train_time_std": 5.992345977214337,
+          "test_mean_duration": 116.716,
+          "test_std_duration": 81.59418694980667,
+          "test_median_duration": 95.0,
+          "test_min_duration": 64,
+          "test_max_duration": 500,
+          "success": 481,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 321.682,
+          "final_test_std_duration": 199.00822313663323,
+          "final_success": 224,
+          "per_seed_test_mean": [
+            87.84,
+            185.44,
+            100.28,
+            95.05,
+            114.97
+          ],
+          "per_seed_test_std": [
+            23.96402303454076,
+            154.47856291408203,
+            36.90232512999689,
+            20.649636800680057,
+            27.614291589682324
+          ],
+          "per_seed_final_mean": [
+            407.08,
+            500.0,
+            500.0,
+            86.36,
+            114.97
+          ],
+          "eval_swing_second_half": 0.2903739575787406,
+          "late_eval_sd": 109.69639173838664,
+          "seeds_fell_after_learning": 2,
+          "seeds_reached": 3,
+          "steps_to_learn": [
+            30000,
+            null,
+            null,
+            60000,
+            null
+          ],
+          "seeds_learned": 2,
+          "mean_steps_to_learn": 45000.0,
+          "mean_q_last_quarter": -60.09132102590272,
+          "per_seed_mean_q_last_quarter": [
+            -58.77135274739293,
+            -60.74598760584576,
+            -59.497359581402065,
+            -59.205195881230104,
+            -62.23670931364273
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.308860016431637
+        },
+        {
+          "value": 0.001,
+          "is_baseline": true,
+          "seeds": 5,
+          "train_time_s": 158.1293514251709,
+          "train_time_std": 8.705987515305265,
+          "test_mean_duration": 128.522,
+          "test_std_duration": 124.14724127422244,
+          "test_median_duration": 83.0,
+          "test_min_duration": 63,
+          "test_max_duration": 500,
+          "success": 452,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 196.788,
+          "final_test_std_duration": 184.15651782111865,
+          "final_success": 366,
+          "per_seed_test_mean": [
+            83.88,
+            81.52,
+            83.88,
+            158.75,
+            234.58
+          ],
+          "per_seed_test_std": [
+            18.95060948887924,
+            16.41431082927334,
+            25.0248996001982,
+            144.41075964068605,
+            191.30181285079343
+          ],
+          "per_seed_final_mean": [
+            85.9,
+            81.52,
+            81.94,
+            500.0,
+            234.58
+          ],
+          "eval_swing_second_half": 0.32471415624656896,
+          "late_eval_sd": 45.14205478044272,
+          "seeds_fell_after_learning": 1,
+          "seeds_reached": 3,
+          "steps_to_learn": [
+            45000,
+            40000,
+            55000,
+            null,
+            null
+          ],
+          "seeds_learned": 3,
+          "mean_steps_to_learn": 46666.666666666664,
+          "mean_q_last_quarter": -43.54235197703578,
+          "per_seed_mean_q_last_quarter": [
+            -37.646437030036815,
+            -39.74820252872668,
+            -45.7773853445466,
+            -51.10116189750651,
+            -43.43857308436231
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.6801130730864036
+        },
+        {
+          "value": 0.005,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 179.8334945678711,
+          "train_time_std": 14.033718366468296,
+          "test_mean_duration": 185.126,
+          "test_std_duration": 175.43791529769157,
+          "test_median_duration": 90.0,
+          "test_min_duration": 62,
+          "test_max_duration": 500,
+          "success": 383,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 310.974,
+          "final_test_std_duration": 204.93130879394687,
+          "final_success": 231,
+          "per_seed_test_mean": [
+            147.91,
+            81.71,
+            83.92,
+            112.09,
+            500.0
+          ],
+          "per_seed_test_std": [
+            134.51201396157893,
+            22.290937620477074,
+            17.79869658149158,
+            90.45828817747989,
+            0.0
+          ],
+          "per_seed_final_mean": [
+            147.91,
+            81.71,
+            325.25,
+            500.0,
+            500.0
+          ],
+          "eval_swing_second_half": 0.2781276421523275,
+          "late_eval_sd": 175.09816162442104,
+          "seeds_fell_after_learning": 2,
+          "seeds_reached": 4,
+          "steps_to_learn": [
+            60000,
+            60000,
+            null,
+            40000,
+            null
+          ],
+          "seeds_learned": 3,
+          "mean_steps_to_learn": 53333.333333333336,
+          "mean_q_last_quarter": -45.27705684747803,
+          "per_seed_mean_q_last_quarter": [
+            -46.529952697465255,
+            -48.06319557176878,
+            -37.78048376014523,
+            -46.251796097551676,
+            -47.7598561104592
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 3.0479736710881355
+        }
+      ],
+      "memory": [
+        {
+          "value": 2000,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 157.16950421333314,
+          "train_time_std": 20.944547723655322,
+          "test_mean_duration": 85.85,
+          "test_std_duration": 27.051423252760657,
+          "test_median_duration": 79.0,
+          "test_min_duration": 62,
+          "test_max_duration": 500,
+          "success": 499,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 85.918,
+          "final_test_std_duration": 26.820948454519648,
+          "final_success": 499,
+          "per_seed_test_mean": [
+            86.8,
+            84.68,
+            88.61,
+            85.58,
+            83.58
+          ],
+          "per_seed_test_std": [
+            20.365166338628317,
+            20.603824887627056,
+            45.09653977856837,
+            22.91644824138331,
+            15.673659432308716
+          ],
+          "per_seed_final_mean": [
+            86.8,
+            84.68,
+            88.61,
+            85.92,
+            83.58
+          ],
+          "eval_swing_second_half": 0.2665762092602627,
+          "late_eval_sd": 39.18715310231976,
+          "seeds_fell_after_learning": 1,
+          "seeds_reached": 5,
+          "steps_to_learn": [
+            60000,
+            60000,
+            60000,
+            55000,
+            55000
+          ],
+          "seeds_learned": 5,
+          "mean_steps_to_learn": 58000.0,
+          "mean_q_last_quarter": -32.947859802799606,
+          "per_seed_mean_q_last_quarter": [
+            -33.66915010183078,
+            -29.512942024732894,
+            -35.00405778856268,
+            -32.53258450485345,
+            -34.020564594018225
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.6638447520098496
+        },
+        {
+          "value": 10000,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 100.98191475868225,
+          "train_time_std": 2.9234659053357612,
+          "test_mean_duration": 83.708,
+          "test_std_duration": 19.317731129716037,
+          "test_median_duration": 78.0,
+          "test_min_duration": 61,
+          "test_max_duration": 218,
+          "success": 500,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 235.6,
+          "final_test_std_duration": 200.8485200343781,
+          "final_success": 318,
+          "per_seed_test_mean": [
+            84.07,
+            84.32,
+            79.61,
+            86.2,
+            84.34
+          ],
+          "per_seed_test_std": [
+            20.926660029732407,
+            22.253934483591884,
+            18.54502359124949,
+            20.700724624998035,
+            11.677516859332725
+          ],
+          "per_seed_final_mean": [
+            84.92,
+            80.85,
+            487.27,
+            439.87,
+            85.09
+          ],
+          "eval_swing_second_half": 0.3502544827905022,
+          "late_eval_sd": 121.69516251556483,
+          "seeds_fell_after_learning": 4,
+          "seeds_reached": 5,
+          "steps_to_learn": [
+            60000,
+            45000,
+            null,
+            null,
+            55000
+          ],
+          "seeds_learned": 3,
+          "mean_steps_to_learn": 53333.333333333336,
+          "mean_q_last_quarter": -36.94898131267452,
+          "per_seed_mean_q_last_quarter": [
+            -36.77621452101255,
+            -36.08947988602619,
+            -38.55357212527056,
+            -39.32791878126665,
+            -33.997721249796655
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 1.7115288683019312
+        },
+        {
+          "value": 50000,
+          "is_baseline": true,
+          "seeds": 5,
+          "train_time_s": 158.1293514251709,
+          "train_time_std": 8.705987515305265,
+          "test_mean_duration": 128.522,
+          "test_std_duration": 124.14724127422244,
+          "test_median_duration": 83.0,
+          "test_min_duration": 63,
+          "test_max_duration": 500,
+          "success": 452,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 196.788,
+          "final_test_std_duration": 184.15651782111865,
+          "final_success": 366,
+          "per_seed_test_mean": [
+            83.88,
+            81.52,
+            83.88,
+            158.75,
+            234.58
+          ],
+          "per_seed_test_std": [
+            18.95060948887924,
+            16.41431082927334,
+            25.0248996001982,
+            144.41075964068605,
+            191.30181285079343
+          ],
+          "per_seed_final_mean": [
+            85.9,
+            81.52,
+            81.94,
+            500.0,
+            234.58
+          ],
+          "eval_swing_second_half": 0.32471415624656896,
+          "late_eval_sd": 45.14205478044272,
+          "seeds_fell_after_learning": 1,
+          "seeds_reached": 3,
+          "steps_to_learn": [
+            45000,
+            40000,
+            55000,
+            null,
+            null
+          ],
+          "seeds_learned": 3,
+          "mean_steps_to_learn": 46666.666666666664,
+          "mean_q_last_quarter": -43.54235197703578,
+          "per_seed_mean_q_last_quarter": [
+            -37.646437030036815,
+            -39.74820252872668,
+            -45.7773853445466,
+            -51.10116189750651,
+            -43.43857308436231
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.6801130730864036
+        },
+        {
+          "value": 200000,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 150.06126556396484,
+          "train_time_std": 6.216935543107203,
+          "test_mean_duration": 94.308,
+          "test_std_duration": 60.89227484665029,
+          "test_median_duration": 80.0,
+          "test_min_duration": 62,
+          "test_max_duration": 500,
+          "success": 491,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 96.868,
+          "final_test_std_duration": 67.93613601022655,
+          "final_success": 488,
+          "per_seed_test_mean": [
+            83.88,
+            82.41,
+            124.81,
+            84.5,
+            95.94
+          ],
+          "per_seed_test_std": [
+            18.95060948887924,
+            11.564683307380278,
+            106.07494473248619,
+            13.017296186228537,
+            73.11358560486553
+          ],
+          "per_seed_final_mean": [
+            83.0,
+            108.57,
+            124.81,
+            84.5,
+            83.46
+          ],
+          "eval_swing_second_half": 0.33837732333155773,
+          "late_eval_sd": 74.32514540332762,
+          "seeds_fell_after_learning": 1,
+          "seeds_reached": 5,
+          "steps_to_learn": [
+            45000,
+            40000,
+            60000,
+            60000,
+            55000
+          ],
+          "seeds_learned": 5,
+          "mean_steps_to_learn": 52000.0,
+          "mean_q_last_quarter": -43.89293274138289,
+          "per_seed_mean_q_last_quarter": [
+            -38.33378724342241,
+            -39.982616921487576,
+            -46.29312804996173,
+            -51.08278042747721,
+            -43.77235106456551
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.543368172810035
+        }
+      ],
+      "batch": [
+        {
+          "value": 16,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 150.68383493423462,
+          "train_time_std": 5.218763335265855,
+          "test_mean_duration": 322.556,
+          "test_std_duration": 192.46851915053534,
+          "test_median_duration": 500.0,
+          "test_min_duration": 64,
+          "test_max_duration": 500,
+          "success": 247,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 422.01,
+          "final_test_std_duration": 157.046725212594,
+          "final_success": 100,
+          "per_seed_test_mean": [
+            110.05,
+            496.55,
+            87.7,
+            418.48,
+            500.0
+          ],
+          "per_seed_test_std": [
+            40.8603414082653,
+            34.32706658017839,
+            27.568641605998657,
+            101.66056069095823,
+            0.0
+          ],
+          "per_seed_final_mean": [
+            110.05,
+            500.0,
+            500.0,
+            500.0,
+            500.0
+          ],
+          "eval_swing_second_half": 0.0724380158130716,
+          "late_eval_sd": 125.49000000000002,
+          "seeds_fell_after_learning": 1,
+          "seeds_reached": 1,
+          "steps_to_learn": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "seeds_learned": 0,
+          "mean_steps_to_learn": null,
+          "mean_q_last_quarter": -54.62653711202271,
+          "per_seed_mean_q_last_quarter": [
+            -53.37296922836389,
+            -55.750984646674844,
+            -51.126883862846306,
+            -56.20917798005859,
+            -56.672669842169896
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.553920017190126
+        },
+        {
+          "value": 64,
+          "is_baseline": true,
+          "seeds": 5,
+          "train_time_s": 158.1293514251709,
+          "train_time_std": 8.705987515305265,
+          "test_mean_duration": 128.522,
+          "test_std_duration": 124.14724127422244,
+          "test_median_duration": 83.0,
+          "test_min_duration": 63,
+          "test_max_duration": 500,
+          "success": 452,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 196.788,
+          "final_test_std_duration": 184.15651782111865,
+          "final_success": 366,
+          "per_seed_test_mean": [
+            83.88,
+            81.52,
+            83.88,
+            158.75,
+            234.58
+          ],
+          "per_seed_test_std": [
+            18.95060948887924,
+            16.41431082927334,
+            25.0248996001982,
+            144.41075964068605,
+            191.30181285079343
+          ],
+          "per_seed_final_mean": [
+            85.9,
+            81.52,
+            81.94,
+            500.0,
+            234.58
+          ],
+          "eval_swing_second_half": 0.32471415624656896,
+          "late_eval_sd": 45.14205478044272,
+          "seeds_fell_after_learning": 1,
+          "seeds_reached": 3,
+          "steps_to_learn": [
+            45000,
+            40000,
+            55000,
+            null,
+            null
+          ],
+          "seeds_learned": 3,
+          "mean_steps_to_learn": 46666.666666666664,
+          "mean_q_last_quarter": -43.54235197703578,
+          "per_seed_mean_q_last_quarter": [
+            -37.646437030036815,
+            -39.74820252872668,
+            -45.7773853445466,
+            -51.10116189750651,
+            -43.43857308436231
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 2.6801130730864036
+        },
+        {
+          "value": 256,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 221.2763912677765,
+          "train_time_std": 13.120494535920786,
+          "test_mean_duration": 82.512,
+          "test_std_duration": 15.031495467850162,
+          "test_median_duration": 78.0,
+          "test_min_duration": 62,
+          "test_max_duration": 201,
+          "success": 500,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 81.67,
+          "final_test_std_duration": 12.4884386534106,
+          "final_success": 500,
+          "per_seed_test_mean": [
+            80.85,
+            86.79,
+            83.02,
+            81.4,
+            80.5
+          ],
+          "per_seed_test_std": [
+            12.920816537665102,
+            17.007230815156237,
+            17.968294298569354,
+            11.834694757364892,
+            13.56502856613284
+          ],
+          "per_seed_final_mean": [
+            78.26,
+            82.03,
+            82.16,
+            81.4,
+            84.5
+          ],
+          "eval_swing_second_half": 0.2134351995059322,
+          "late_eval_sd": 24.96038239775102,
+          "seeds_fell_after_learning": 1,
+          "seeds_reached": 5,
+          "steps_to_learn": [
+            40000,
+            40000,
+            40000,
+            50000,
+            50000
+          ],
+          "seeds_learned": 5,
+          "mean_steps_to_learn": 44000.0,
+          "mean_q_last_quarter": -36.40098228108481,
+          "per_seed_mean_q_last_quarter": [
+            -35.629751789214296,
+            -36.09889335126745,
+            -37.15679859630806,
+            -37.092953135474794,
+            -36.02651453315942
+          ],
+          "updates": [
+            59001,
+            59001,
+            59001,
+            59001,
+            59001
+          ],
+          "time_per_1000_updates_s": 3.750383743797164
+        }
+      ]
+    },
+    "MountainCar-v0": {
+      "gamma": [
+        {
+          "value": 0.95,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 398.49869003295896,
+          "train_time_std": 11.577020764473122,
+          "test_mean_duration": 135.822,
+          "test_std_duration": 40.88772818340486,
+          "test_median_duration": 129.0,
+          "test_min_duration": 83,
+          "test_max_duration": 200,
+          "success": 410,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 176.812,
+          "final_test_std_duration": 34.79351456809157,
+          "final_success": 156,
+          "per_seed_test_mean": [
+            127.98,
+            140.31,
+            147.53,
+            112.36,
+            150.93
+          ],
+          "per_seed_test_std": [
+            15.10561485011451,
+            35.377873028207894,
+            49.70079576827719,
+            24.989005582455658,
+            52.7939873470455
+          ],
+          "per_seed_final_mean": [
+            200.0,
+            148.85,
+            135.21,
+            200.0,
+            200.0
+          ],
+          "eval_swing_second_half": 0.12192480487646318,
+          "late_eval_sd": null,
+          "seeds_fell_after_learning": 0,
+          "seeds_reached": 0,
+          "steps_to_learn": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "seeds_learned": 0,
+          "mean_steps_to_learn": null,
+          "mean_q_last_quarter": -18.083054633165467,
+          "per_seed_mean_q_last_quarter": [
+            -17.971806288907658,
+            -17.962677199991184,
+            -17.957458181167738,
+            -18.253938644836484,
+            -18.269392850924273
+          ],
+          "updates": [
+            59504,
+            59504,
+            59504,
+            59504,
+            59504
+          ],
+          "time_per_1000_updates_s": 6.697006756402241
+        },
+        {
+          "value": 0.98,
+          "is_baseline": true,
+          "seeds": 5,
+          "train_time_s": 391.84646649360656,
+          "train_time_std": 3.6981032945038446,
+          "test_mean_duration": 135.238,
+          "test_std_duration": 46.310099935111346,
+          "test_median_duration": 107.0,
+          "test_min_duration": 83,
+          "test_max_duration": 200,
+          "success": 350,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 136.934,
+          "final_test_std_duration": 45.35603205748933,
+          "final_success": 350,
+          "per_seed_test_mean": [
+            102.56,
+            100.04,
+            107.45,
+            166.14,
+            200.0
+          ],
+          "per_seed_test_std": [
+            6.956033352421478,
+            6.913638694638302,
+            17.841174288706448,
+            45.61425654332207,
+            0.0
+          ],
+          "per_seed_final_mean": [
+            109.04,
+            102.04,
+            107.45,
+            166.14,
+            200.0
+          ],
+          "eval_swing_second_half": 0.1298803794877322,
+          "late_eval_sd": 13.23871283673086,
+          "seeds_fell_after_learning": 0,
+          "seeds_reached": 3,
+          "steps_to_learn": [
+            110000,
+            105000,
+            90000,
+            null,
+            null
+          ],
+          "seeds_learned": 3,
+          "mean_steps_to_learn": 101666.66666666667,
+          "mean_q_last_quarter": -38.47664815850851,
+          "per_seed_mean_q_last_quarter": [
+            -33.6976870129359,
+            -33.92037302161348,
+            -32.12636259252273,
+            -44.622647191162855,
+            -48.01617097430759
+          ],
+          "updates": [
+            59504,
+            59504,
+            59504,
+            59504,
+            59504
+          ],
+          "time_per_1000_updates_s": 6.585212195711323
+        },
+        {
+          "value": 0.995,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 412.5843086719513,
+          "train_time_std": 44.85410039309085,
+          "test_mean_duration": 103.64,
+          "test_std_duration": 15.010076615394075,
+          "test_median_duration": 104.0,
+          "test_min_duration": 83,
+          "test_max_duration": 162,
+          "success": 500,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 104.056,
+          "final_test_std_duration": 15.566144802101771,
+          "final_success": 500,
+          "per_seed_test_mean": [
+            102.74,
+            114.56,
+            99.93,
+            101.51,
+            99.46
+          ],
+          "per_seed_test_std": [
+            9.006242279663589,
+            26.651198847331422,
+            7.989061271513694,
+            6.6324882208715605,
+            8.453898508972058
+          ],
+          "per_seed_final_mean": [
+            102.74,
+            114.56,
+            102.01,
+            101.51,
+            99.46
+          ],
+          "eval_swing_second_half": 0.1667525420078741,
+          "late_eval_sd": 10.822578343595616,
+          "seeds_fell_after_learning": 0,
+          "seeds_reached": 4,
+          "steps_to_learn": [
+            105000,
+            null,
+            90000,
+            110000,
+            110000
+          ],
+          "seeds_learned": 4,
+          "mean_steps_to_learn": 103750.0,
+          "mean_q_last_quarter": -58.97103984435306,
+          "per_seed_mean_q_last_quarter": [
+            -54.05929387013494,
+            -76.98218009366177,
+            -49.66580713782308,
+            -58.71237467611234,
+            -55.43554344403318
+          ],
+          "updates": [
+            59504,
+            59504,
+            59504,
+            59504,
+            59504
+          ],
+          "time_per_1000_updates_s": 6.933723929012357
+        }
+      ],
+      "eps": [
+        {
+          "value": 3000,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 420.8919385910034,
+          "train_time_std": 18.5957548950495,
+          "test_mean_duration": 102.308,
+          "test_std_duration": 8.57234716982461,
+          "test_median_duration": 104.5,
+          "test_min_duration": 83,
+          "test_max_duration": 116,
+          "success": 500,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 114.6,
+          "final_test_std_duration": 28.132827799565405,
+          "final_success": 469,
+          "per_seed_test_mean": [
+            102.45,
+            101.12,
+            105.02,
+            100.71,
+            102.24
+          ],
+          "per_seed_test_std": [
+            7.8196866944910255,
+            8.768443419444527,
+            8.209725939396517,
+            5.5159677301449115,
+            10.964597575834693
+          ],
+          "per_seed_final_mean": [
+            143.15,
+            105.72,
+            113.81,
+            100.71,
+            109.61
+          ],
+          "eval_swing_second_half": 0.12800926308673186,
+          "late_eval_sd": 10.842221487692772,
+          "seeds_fell_after_learning": 0,
+          "seeds_reached": 5,
+          "steps_to_learn": [
+            null,
+            90000,
+            105000,
+            95000,
+            95000
+          ],
+          "seeds_learned": 4,
+          "mean_steps_to_learn": 96250.0,
+          "mean_q_last_quarter": -32.32703513785291,
+          "per_seed_mean_q_last_quarter": [
+            -36.80105838549374,
+            -31.388483452183966,
+            -32.63107642503016,
+            -30.63255797154978,
+            -30.18199945500688
+          ],
+          "updates": [
+            59504,
+            59504,
+            59504,
+            59504,
+            59504
+          ],
+          "time_per_1000_updates_s": 7.073338575406753
+        },
+        {
+          "value": 10000,
+          "is_baseline": true,
+          "seeds": 5,
+          "train_time_s": 391.84646649360656,
+          "train_time_std": 3.6981032945038446,
+          "test_mean_duration": 135.238,
+          "test_std_duration": 46.310099935111346,
+          "test_median_duration": 107.0,
+          "test_min_duration": 83,
+          "test_max_duration": 200,
+          "success": 350,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 136.934,
+          "final_test_std_duration": 45.35603205748933,
+          "final_success": 350,
+          "per_seed_test_mean": [
+            102.56,
+            100.04,
+            107.45,
+            166.14,
+            200.0
+          ],
+          "per_seed_test_std": [
+            6.956033352421478,
+            6.913638694638302,
+            17.841174288706448,
+            45.61425654332207,
+            0.0
+          ],
+          "per_seed_final_mean": [
+            109.04,
+            102.04,
+            107.45,
+            166.14,
+            200.0
+          ],
+          "eval_swing_second_half": 0.1298803794877322,
+          "late_eval_sd": 13.23871283673086,
+          "seeds_fell_after_learning": 0,
+          "seeds_reached": 3,
+          "steps_to_learn": [
+            110000,
+            105000,
+            90000,
+            null,
+            null
+          ],
+          "seeds_learned": 3,
+          "mean_steps_to_learn": 101666.66666666667,
+          "mean_q_last_quarter": -38.47664815850851,
+          "per_seed_mean_q_last_quarter": [
+            -33.6976870129359,
+            -33.92037302161348,
+            -32.12636259252273,
+            -44.622647191162855,
+            -48.01617097430759
+          ],
+          "updates": [
+            59504,
+            59504,
+            59504,
+            59504,
+            59504
+          ],
+          "time_per_1000_updates_s": 6.585212195711323
+        },
+        {
+          "value": 30000,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 381.58054571151735,
+          "train_time_std": 24.142886770596967,
+          "test_mean_duration": 179.07,
+          "test_std_duration": 39.9385164972361,
+          "test_median_duration": 200.0,
+          "test_min_duration": 85,
+          "test_max_duration": 200,
+          "success": 108,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 180.888,
+          "final_test_std_duration": 38.22668512963163,
+          "final_success": 100,
+          "per_seed_test_mean": [
+            104.44,
+            200.0,
+            190.91,
+            200.0,
+            200.0
+          ],
+          "per_seed_test_std": [
+            1.0131140113531152,
+            0.0,
+            30.82826462842176,
+            0.0,
+            0.0
+          ],
+          "per_seed_final_mean": [
+            104.44,
+            200.0,
+            200.0,
+            200.0,
+            200.0
+          ],
+          "eval_swing_second_half": 0.031025629015126944,
+          "late_eval_sd": null,
+          "seeds_fell_after_learning": 0,
+          "seeds_reached": 1,
+          "steps_to_learn": [
+            120000,
+            null,
+            null,
+            null,
+            null
+          ],
+          "seeds_learned": 1,
+          "mean_steps_to_learn": 120000.0,
+          "mean_q_last_quarter": -46.593082655916994,
+          "per_seed_mean_q_last_quarter": [
+            -40.66553232609028,
+            -48.3198823139175,
+            -47.83531188156982,
+            -48.0141875722659,
+            -48.13049918574145
+          ],
+          "updates": [
+            59504,
+            59504,
+            59504,
+            59504,
+            59504
+          ],
+          "time_per_1000_updates_s": 6.412687310290354
+        }
+      ],
+      "lr": [
+        {
+          "value": 0.001,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 383.69850997924806,
+          "train_time_std": 18.523934258826582,
+          "test_mean_duration": 121.304,
+          "test_std_duration": 40.18765462178652,
+          "test_median_duration": 105.0,
+          "test_min_duration": 83,
+          "test_max_duration": 200,
+          "success": 400,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 121.926,
+          "final_test_std_duration": 40.010505170517405,
+          "final_success": 400,
+          "per_seed_test_mean": [
+            200.0,
+            106.51,
+            98.84,
+            101.99,
+            99.18
+          ],
+          "per_seed_test_std": [
+            0.0,
+            9.539910901051435,
+            7.606207990845372,
+            8.96938682408112,
+            8.177261155179039
+          ],
+          "per_seed_final_mean": [
+            200.0,
+            106.51,
+            98.84,
+            105.1,
+            99.18
+          ],
+          "eval_swing_second_half": 0.12379918127547399,
+          "late_eval_sd": 7.705444767285133,
+          "seeds_fell_after_learning": 0,
+          "seeds_reached": 4,
+          "steps_to_learn": [
+            null,
+            120000,
+            120000,
+            110000,
+            95000
+          ],
+          "seeds_learned": 4,
+          "mean_steps_to_learn": 111250.0,
+          "mean_q_last_quarter": -36.365710559263086,
+          "per_seed_mean_q_last_quarter": [
+            -48.353571282519916,
+            -36.31035350244549,
+            -34.60559978545292,
+            -31.855513560880507,
+            -30.703514665016613
+          ],
+          "updates": [
+            59504,
+            59504,
+            59504,
+            59504,
+            59504
+          ],
+          "time_per_1000_updates_s": 6.448280955553375
+        },
+        {
+          "value": 0.004,
+          "is_baseline": true,
+          "seeds": 5,
+          "train_time_s": 391.84646649360656,
+          "train_time_std": 3.6981032945038446,
+          "test_mean_duration": 135.238,
+          "test_std_duration": 46.310099935111346,
+          "test_median_duration": 107.0,
+          "test_min_duration": 83,
+          "test_max_duration": 200,
+          "success": 350,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 136.934,
+          "final_test_std_duration": 45.35603205748933,
+          "final_success": 350,
+          "per_seed_test_mean": [
+            102.56,
+            100.04,
+            107.45,
+            166.14,
+            200.0
+          ],
+          "per_seed_test_std": [
+            6.956033352421478,
+            6.913638694638302,
+            17.841174288706448,
+            45.61425654332207,
+            0.0
+          ],
+          "per_seed_final_mean": [
+            109.04,
+            102.04,
+            107.45,
+            166.14,
+            200.0
+          ],
+          "eval_swing_second_half": 0.1298803794877322,
+          "late_eval_sd": 13.23871283673086,
+          "seeds_fell_after_learning": 0,
+          "seeds_reached": 3,
+          "steps_to_learn": [
+            110000,
+            105000,
+            90000,
+            null,
+            null
+          ],
+          "seeds_learned": 3,
+          "mean_steps_to_learn": 101666.66666666667,
+          "mean_q_last_quarter": -38.47664815850851,
+          "per_seed_mean_q_last_quarter": [
+            -33.6976870129359,
+            -33.92037302161348,
+            -32.12636259252273,
+            -44.622647191162855,
+            -48.01617097430759
+          ],
+          "updates": [
+            59504,
+            59504,
+            59504,
+            59504,
+            59504
+          ],
+          "time_per_1000_updates_s": 6.585212195711323
+        },
+        {
+          "value": 0.01,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 397.72182264328,
+          "train_time_std": 18.30232175004131,
+          "test_mean_duration": 113.076,
+          "test_std_duration": 25.393034950552877,
+          "test_median_duration": 105.0,
+          "test_min_duration": 83,
+          "test_max_duration": 196,
+          "success": 500,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 168.61,
+          "final_test_std_duration": 41.84052939435638,
+          "final_success": 224,
+          "per_seed_test_mean": [
+            101.45,
+            107.44,
+            126.02,
+            129.34,
+            101.13
+          ],
+          "per_seed_test_std": [
+            9.292335551410098,
+            10.57196292085817,
+            32.07241182075336,
+            34.890462880277184,
+            6.183292003455765
+          ],
+          "per_seed_final_mean": [
+            200.0,
+            177.49,
+            126.02,
+            139.54,
+            200.0
+          ],
+          "eval_swing_second_half": 0.15634354974203699,
+          "late_eval_sd": 43.54675047816582,
+          "seeds_fell_after_learning": 3,
+          "seeds_reached": 3,
+          "steps_to_learn": [
+            null,
+            null,
+            null,
+            null,
+            105000
+          ],
+          "seeds_learned": 1,
+          "mean_steps_to_learn": 105000.0,
+          "mean_q_last_quarter": -35.400594984005956,
+          "per_seed_mean_q_last_quarter": [
+            -34.26291907154916,
+            -35.85522955760332,
+            -35.161342832077445,
+            -36.055927617459176,
+            -35.66755584134067
+          ],
+          "updates": [
+            59504,
+            59504,
+            59504,
+            59504,
+            59504
+          ],
+          "time_per_1000_updates_s": 6.683951039312989
+        }
+      ],
+      "memory": [
+        {
+          "value": 2000,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 384.77482624053954,
+          "train_time_std": 20.583061225783908,
+          "test_mean_duration": 142.16,
+          "test_std_duration": 43.051950013907614,
+          "test_median_duration": 133.0,
+          "test_min_duration": 84,
+          "test_max_duration": 200,
+          "success": 373,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 150.502,
+          "final_test_std_duration": 47.68381272507474,
+          "final_success": 273,
+          "per_seed_test_mean": [
+            141.91,
+            158.29,
+            101.66,
+            200.0,
+            108.94
+          ],
+          "per_seed_test_std": [
+            47.0574319316301,
+            25.218364340297725,
+            8.068729763723656,
+            0.0,
+            1.5350570021989411
+          ],
+          "per_seed_final_mean": [
+            141.91,
+            200.0,
+            101.66,
+            200.0,
+            108.94
+          ],
+          "eval_swing_second_half": 0.10130476634704311,
+          "late_eval_sd": 15.876471388504438,
+          "seeds_fell_after_learning": 0,
+          "seeds_reached": 2,
+          "steps_to_learn": [
+            null,
+            null,
+            100000,
+            null,
+            120000
+          ],
+          "seeds_learned": 2,
+          "mean_steps_to_learn": 110000.0,
+          "mean_q_last_quarter": -38.41338596118047,
+          "per_seed_mean_q_last_quarter": [
+            -29.258763987909248,
+            -46.767919064355446,
+            -32.09946361491127,
+            -48.19364876103197,
+            -35.74713437769437
+          ],
+          "updates": [
+            59504,
+            59504,
+            59504,
+            59504,
+            59504
+          ],
+          "time_per_1000_updates_s": 6.4663690884737095
+        },
+        {
+          "value": 10000,
+          "is_baseline": true,
+          "seeds": 5,
+          "train_time_s": 391.84646649360656,
+          "train_time_std": 3.6981032945038446,
+          "test_mean_duration": 135.238,
+          "test_std_duration": 46.310099935111346,
+          "test_median_duration": 107.0,
+          "test_min_duration": 83,
+          "test_max_duration": 200,
+          "success": 350,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 136.934,
+          "final_test_std_duration": 45.35603205748933,
+          "final_success": 350,
+          "per_seed_test_mean": [
+            102.56,
+            100.04,
+            107.45,
+            166.14,
+            200.0
+          ],
+          "per_seed_test_std": [
+            6.956033352421478,
+            6.913638694638302,
+            17.841174288706448,
+            45.61425654332207,
+            0.0
+          ],
+          "per_seed_final_mean": [
+            109.04,
+            102.04,
+            107.45,
+            166.14,
+            200.0
+          ],
+          "eval_swing_second_half": 0.1298803794877322,
+          "late_eval_sd": 13.23871283673086,
+          "seeds_fell_after_learning": 0,
+          "seeds_reached": 3,
+          "steps_to_learn": [
+            110000,
+            105000,
+            90000,
+            null,
+            null
+          ],
+          "seeds_learned": 3,
+          "mean_steps_to_learn": 101666.66666666667,
+          "mean_q_last_quarter": -38.47664815850851,
+          "per_seed_mean_q_last_quarter": [
+            -33.6976870129359,
+            -33.92037302161348,
+            -32.12636259252273,
+            -44.622647191162855,
+            -48.01617097430759
+          ],
+          "updates": [
+            59504,
+            59504,
+            59504,
+            59504,
+            59504
+          ],
+          "time_per_1000_updates_s": 6.585212195711323
+        },
+        {
+          "value": 50000,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 405.94518332481385,
+          "train_time_std": 20.07671237064815,
+          "test_mean_duration": 119.484,
+          "test_std_duration": 37.17603722830071,
+          "test_median_duration": 107.0,
+          "test_min_duration": 83,
+          "test_max_duration": 200,
+          "success": 436,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 133.864,
+          "final_test_std_duration": 40.35201982553042,
+          "final_success": 420,
+          "per_seed_test_mean": [
+            140.99,
+            106.27,
+            98.81,
+            110.13,
+            141.22
+          ],
+          "per_seed_test_std": [
+            46.579071480655344,
+            3.79435106441141,
+            7.326247334072199,
+            28.731395719665276,
+            47.144793986186855
+          ],
+          "per_seed_final_mean": [
+            140.99,
+            149.06,
+            127.92,
+            110.13,
+            141.22
+          ],
+          "eval_swing_second_half": 0.1387641757953157,
+          "late_eval_sd": 16.783339748920135,
+          "seeds_fell_after_learning": 0,
+          "seeds_reached": 3,
+          "steps_to_learn": [
+            null,
+            null,
+            95000,
+            120000,
+            null
+          ],
+          "seeds_learned": 2,
+          "mean_steps_to_learn": 107500.0,
+          "mean_q_last_quarter": -37.38173018354249,
+          "per_seed_mean_q_last_quarter": [
+            -39.7958940619491,
+            -32.90679955474315,
+            -33.164014702465366,
+            -39.381502218871404,
+            -41.660440379683415
+          ],
+          "updates": [
+            59504,
+            59504,
+            59504,
+            59504,
+            59504
+          ],
+          "time_per_1000_updates_s": 6.822149491207545
+        }
+      ],
+      "batch": [
+        {
+          "value": 32,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 300.22992939949035,
+          "train_time_std": 29.36012211069421,
+          "test_mean_duration": 103.454,
+          "test_std_duration": 14.221950780395776,
+          "test_median_duration": 104.0,
+          "test_min_duration": 83,
+          "test_max_duration": 200,
+          "success": 493,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 134.09,
+          "final_test_std_duration": 44.184453148137976,
+          "final_success": 372,
+          "per_seed_test_mean": [
+            116.03,
+            103.22,
+            98.79,
+            99.11,
+            100.12
+          ],
+          "per_seed_test_std": [
+            23.17690876713286,
+            10.340773665446893,
+            7.658061112318182,
+            6.891872024348681,
+            7.150216779930522
+          ],
+          "per_seed_final_mean": [
+            112.81,
+            114.61,
+            98.79,
+            154.94,
+            189.3
+          ],
+          "eval_swing_second_half": 0.17472290165994228,
+          "late_eval_sd": 22.471367716735998,
+          "seeds_fell_after_learning": 1,
+          "seeds_reached": 4,
+          "steps_to_learn": [
+            null,
+            115000,
+            120000,
+            100000,
+            null
+          ],
+          "seeds_learned": 3,
+          "mean_steps_to_learn": 111666.66666666667,
+          "mean_q_last_quarter": -33.945593416459054,
+          "per_seed_mean_q_last_quarter": [
+            -33.69377531585292,
+            -34.75979411178017,
+            -34.884820692347134,
+            -34.14514448020936,
+            -32.244432482105694
+          ],
+          "updates": [
+            59504,
+            59504,
+            59504,
+            59504,
+            59504
+          ],
+          "time_per_1000_updates_s": 5.045541970279148
+        },
+        {
+          "value": 128,
+          "is_baseline": true,
+          "seeds": 5,
+          "train_time_s": 391.84646649360656,
+          "train_time_std": 3.6981032945038446,
+          "test_mean_duration": 135.238,
+          "test_std_duration": 46.310099935111346,
+          "test_median_duration": 107.0,
+          "test_min_duration": 83,
+          "test_max_duration": 200,
+          "success": 350,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 136.934,
+          "final_test_std_duration": 45.35603205748933,
+          "final_success": 350,
+          "per_seed_test_mean": [
+            102.56,
+            100.04,
+            107.45,
+            166.14,
+            200.0
+          ],
+          "per_seed_test_std": [
+            6.956033352421478,
+            6.913638694638302,
+            17.841174288706448,
+            45.61425654332207,
+            0.0
+          ],
+          "per_seed_final_mean": [
+            109.04,
+            102.04,
+            107.45,
+            166.14,
+            200.0
+          ],
+          "eval_swing_second_half": 0.1298803794877322,
+          "late_eval_sd": 13.23871283673086,
+          "seeds_fell_after_learning": 0,
+          "seeds_reached": 3,
+          "steps_to_learn": [
+            110000,
+            105000,
+            90000,
+            null,
+            null
+          ],
+          "seeds_learned": 3,
+          "mean_steps_to_learn": 101666.66666666667,
+          "mean_q_last_quarter": -38.47664815850851,
+          "per_seed_mean_q_last_quarter": [
+            -33.6976870129359,
+            -33.92037302161348,
+            -32.12636259252273,
+            -44.622647191162855,
+            -48.01617097430759
+          ],
+          "updates": [
+            59504,
+            59504,
+            59504,
+            59504,
+            59504
+          ],
+          "time_per_1000_updates_s": 6.585212195711323
+        },
+        {
+          "value": 512,
+          "is_baseline": false,
+          "seeds": 5,
+          "train_time_s": 511.8737150192261,
+          "train_time_std": 15.532424596575176,
+          "test_mean_duration": 107.488,
+          "test_std_duration": 23.002561944270468,
+          "test_median_duration": 104.0,
+          "test_min_duration": 83,
+          "test_max_duration": 200,
+          "success": 494,
+          "episodes_tested": 500,
+          "final_test_mean_duration": 118.858,
+          "final_test_std_duration": 30.34287125504111,
+          "final_success": 453,
+          "per_seed_test_mean": [
+            98.88,
+            107.77,
+            99.47,
+            100.51,
+            130.81
+          ],
+          "per_seed_test_std": [
+            8.000349992344086,
+            22.658267806696962,
+            8.6214325955725,
+            8.14431703705105,
+            34.589794737754666
+          ],
+          "per_seed_final_mean": [
+            106.69,
+            118.66,
+            135.86,
+            106.09,
+            126.99
+          ],
+          "eval_swing_second_half": 0.13547788469569136,
+          "late_eval_sd": 21.591088438876348,
+          "seeds_fell_after_learning": 1,
+          "seeds_reached": 4,
+          "steps_to_learn": [
+            100000,
+            95000,
+            85000,
+            90000,
+            null
+          ],
+          "seeds_learned": 4,
+          "mean_steps_to_learn": 92500.0,
+          "mean_q_last_quarter": -33.21070836130195,
+          "per_seed_mean_q_last_quarter": [
+            -29.867323822944442,
+            -32.221811620088936,
+            -30.94968941397977,
+            -30.05267668142975,
+            -42.96204026806685
+          ],
+          "updates": [
+            59504,
+            59504,
+            59504,
+            59504,
+            59504
+          ],
+          "time_per_1000_updates_s": 8.602341271498153
+        }
+      ]
+    }
+  },
+  "best": {
+    "CartPole-v1": {
+      "dqn_best": {
+        "seeds": 5,
+        "train_time_s": 145.24048199653626,
+        "train_time_std": 6.932939590644661,
+        "test_mean_duration": 445.392,
+        "test_std_duration": 109.13898632477763,
+        "test_median_duration": 500.0,
+        "test_min_duration": 205,
+        "test_max_duration": 500,
+        "success": 399,
+        "episodes_tested": 500,
+        "final_test_mean_duration": 405.282,
+        "final_test_std_duration": 149.61487384615205,
+        "final_success": 354,
+        "per_seed_test_mean": [
+          500.0,
+          500.0,
+          500.0,
+          227.32,
+          499.64
+        ],
+        "per_seed_test_std": [
+          0.0,
+          0.0,
+          0.0,
+          9.970837477363675,
+          3.5819547735838313
+        ],
+        "per_seed_final_mean": [
+          500.0,
+          500.0,
+          500.0,
+          145.55,
+          380.86
+        ],
+        "eval_swing_second_half": 0.2577016722671016,
+        "late_eval_sd": 46.38276750868069,
+        "seeds_fell_after_learning": 1,
+        "seeds_reached": 4,
+        "steps_to_learn": [
+          55000,
+          40000,
+          60000,
+          null,
+          null
+        ],
+        "seeds_learned": 3,
+        "mean_steps_to_learn": 51666.666666666664,
+        "mean_q_last_quarter": 56.22942889998153,
+        "per_seed_mean_q_last_quarter": [
+          54.931466969165754,
+          59.03269915527023,
+          56.717040402367026,
+          54.75078790955966,
+          55.71515006354494
+        ],
+        "updates": [
+          59001,
+          59001,
+          59001,
+          59001,
+          59001
+        ],
+        "time_per_1000_updates_s": 2.4616613616131295
+      },
+      "dqn_check_baseline": {
+        "seeds": 5,
+        "train_time_s": 143.1087610244751,
+        "train_time_std": 12.657849789570756,
+        "test_mean_duration": 485.816,
+        "test_std_duration": 41.53564907401833,
+        "test_median_duration": 500.0,
+        "test_min_duration": 12,
+        "test_max_duration": 500,
+        "success": 409,
+        "episodes_tested": 500,
+        "final_test_mean_duration": 379.202,
+        "final_test_std_duration": 148.9486931664726,
+        "final_success": 246,
+        "per_seed_test_mean": [
+          500.0,
+          500.0,
+          500.0,
+          438.81,
+          490.27
+        ],
+        "per_seed_test_std": [
+          0.0,
+          0.0,
+          0.0,
+          33.97166319154833,
+          68.1103303471654
+        ],
+        "per_seed_final_mean": [
+          500.0,
+          500.0,
+          160.26,
+          438.81,
+          296.94
+        ],
+        "eval_swing_second_half": 0.27824465765537265,
+        "late_eval_sd": 67.47510336307948,
+        "seeds_fell_after_learning": 2,
+        "seeds_reached": 4,
+        "steps_to_learn": [
+          55000,
+          40000,
+          50000,
+          null,
+          null
+        ],
+        "seeds_learned": 3,
+        "mean_steps_to_learn": 48333.333333333336,
+        "mean_q_last_quarter": 56.008494159478765,
+        "per_seed_mean_q_last_quarter": [
+          54.83958815342944,
+          58.86772844033199,
+          56.52918072298106,
+          54.186465280775096,
+          55.61950819987623
+        ],
+        "updates": [
+          59001,
+          59001,
+          59001,
+          59001,
+          59001
+        ],
+        "time_per_1000_updates_s": 2.4255311100570345
+      },
+      "ddqn_best": {
+        "seeds": 5,
+        "train_time_s": 147.42894840240479,
+        "train_time_std": 12.857156981259845,
+        "test_mean_duration": 500.0,
+        "test_std_duration": 0.0,
+        "test_median_duration": 500.0,
+        "test_min_duration": 500,
+        "test_max_duration": 500,
+        "success": 500,
+        "episodes_tested": 500,
+        "final_test_mean_duration": 386.05,
+        "final_test_std_duration": 139.62089922357612,
+        "final_success": 300,
+        "per_seed_test_mean": [
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0
+        ],
+        "per_seed_test_std": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_seed_final_mean": [
+          500.0,
+          213.11,
+          217.14,
+          500.0,
+          500.0
+        ],
+        "eval_swing_second_half": 0.27891691994560125,
+        "late_eval_sd": 69.96409443205837,
+        "seeds_fell_after_learning": 2,
+        "seeds_reached": 5,
+        "steps_to_learn": [
+          55000,
+          null,
+          null,
+          50000,
+          55000
+        ],
+        "seeds_learned": 3,
+        "mean_steps_to_learn": 53333.333333333336,
+        "mean_q_last_quarter": 54.99009940303754,
+        "per_seed_mean_q_last_quarter": [
+          53.89806775515584,
+          55.62869656213044,
+          57.666557278027156,
+          58.06946438417195,
+          49.687711035702314
+        ],
+        "updates": [
+          59001,
+          59001,
+          59001,
+          59001,
+          59001
+        ],
+        "time_per_1000_updates_s": 2.49875338388171
+      },
+      "ddqn_check_baseline": {
+        "seeds": 5,
+        "train_time_s": 144.66873927116393,
+        "train_time_std": 18.014292010191095,
+        "test_mean_duration": 499.028,
+        "test_std_duration": 21.71283528238539,
+        "test_median_duration": 500.0,
+        "test_min_duration": 14,
+        "test_max_duration": 500,
+        "success": 499,
+        "episodes_tested": 500,
+        "final_test_mean_duration": 371.996,
+        "final_test_std_duration": 116.03485676295723,
+        "final_success": 161,
+        "per_seed_test_mean": [
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          495.14
+        ],
+        "per_seed_test_std": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          48.35638944338174
+        ],
+        "per_seed_final_mean": [
+          320.33,
+          332.01,
+          261.02,
+          500.0,
+          446.62
+        ],
+        "eval_swing_second_half": 0.28969898875246797,
+        "late_eval_sd": 115.64501122809256,
+        "seeds_fell_after_learning": 3,
+        "seeds_reached": 5,
+        "steps_to_learn": [
+          null,
+          null,
+          null,
+          60000,
+          null
+        ],
+        "seeds_learned": 1,
+        "mean_steps_to_learn": 60000.0,
+        "mean_q_last_quarter": 54.891765650957396,
+        "per_seed_mean_q_last_quarter": [
+          54.82150138060451,
+          55.81069902695547,
+          57.27738938496748,
+          57.23156918554107,
+          49.31766927671841
+        ],
+        "updates": [
+          59001,
+          59001,
+          59001,
+          59001,
+          59001
+        ],
+        "time_per_1000_updates_s": 2.451970971189708
+      }
+    },
+    "Acrobot-v1": {
+      "dqn_best": {
+        "seeds": 5,
+        "train_time_s": 175.40379838943483,
+        "train_time_std": 4.425195301539951,
+        "test_mean_duration": 87.726,
+        "test_std_duration": 29.33405740773001,
+        "test_median_duration": 84.0,
+        "test_min_duration": 62,
+        "test_max_duration": 500,
+        "success": 499,
+        "episodes_tested": 500,
+        "final_test_mean_duration": 91.296,
+        "final_test_std_duration": 36.897755812515214,
+        "final_success": 498,
+        "per_seed_test_mean": [
+          97.6,
+          77.34,
+          87.82,
+          92.32,
+          83.55
+        ],
+        "per_seed_test_std": [
+          51.61724518026896,
+          12.449273071147568,
+          15.012248332611609,
+          25.97879134986845,
+          18.409983704501208
+        ],
+        "per_seed_final_mean": [
+          97.6,
+          98.82,
+          84.19,
+          92.32,
+          83.55
+        ],
+        "eval_swing_second_half": 0.04823196642125783,
+        "late_eval_sd": 28.94209346010954,
+        "seeds_fell_after_learning": 1,
+        "seeds_reached": 5,
+        "steps_to_learn": [
+          35000,
+          35000,
+          30000,
+          45000,
+          40000
+        ],
+        "seeds_learned": 5,
+        "mean_steps_to_learn": 37000.0,
+        "mean_q_last_quarter": -78.99571515137231,
+        "per_seed_mean_q_last_quarter": [
+          -83.64355812879572,
+          -75.16138766216103,
+          -71.27554684730477,
+          -83.44384925291223,
+          -81.45423386568777
+        ],
+        "updates": [
+          59001,
+          59001,
+          59001,
+          59001,
+          59001
+        ],
+        "time_per_1000_updates_s": 2.9728953473574147
+      },
+      "dqn_check_baseline": {
+        "seeds": 5,
+        "train_time_s": 153.94362955093385,
+        "train_time_std": 16.37646437973605,
+        "test_mean_duration": 88.708,
+        "test_std_duration": 37.019599349533756,
+        "test_median_duration": 83.0,
+        "test_min_duration": 62,
+        "test_max_duration": 500,
+        "success": 497,
+        "episodes_tested": 500,
+        "final_test_mean_duration": 141.348,
+        "final_test_std_duration": 139.59213049452322,
+        "final_success": 437,
+        "per_seed_test_mean": [
+          80.5,
+          89.75,
+          85.48,
+          92.3,
+          95.51
+        ],
+        "per_seed_test_std": [
+          12.632893571941466,
+          45.11593399232692,
+          21.641848349898396,
+          18.40353226964867,
+          60.92708675129642
+        ],
+        "per_seed_final_mean": [
+          79.76,
+          84.13,
+          353.95,
+          93.39,
+          95.51
+        ],
+        "eval_swing_second_half": 0.3379868414138711,
+        "late_eval_sd": 98.88645296857013,
+        "seeds_fell_after_learning": 3,
+        "seeds_reached": 5,
+        "steps_to_learn": [
+          55000,
+          45000,
+          null,
+          55000,
+          60000
+        ],
+        "seeds_learned": 4,
+        "mean_steps_to_learn": 53750.0,
+        "mean_q_last_quarter": -44.77299112148208,
+        "per_seed_mean_q_last_quarter": [
+          -41.902788796510215,
+          -44.824565875378944,
+          -52.52947626301855,
+          -41.04202127540922,
+          -43.56610339709345
+        ],
+        "updates": [
+          59001,
+          59001,
+          59001,
+          59001,
+          59001
+        ],
+        "time_per_1000_updates_s": 2.6091698369677436
+      },
+      "ddqn_best": {
+        "seeds": 5,
+        "train_time_s": 201.18440699577332,
+        "train_time_std": 7.041985953757416,
+        "test_mean_duration": 90.202,
+        "test_std_duration": 26.965259056793798,
+        "test_median_duration": 85.0,
+        "test_min_duration": 62,
+        "test_max_duration": 364,
+        "success": 500,
+        "episodes_tested": 500,
+        "final_test_mean_duration": 91.742,
+        "final_test_std_duration": 24.827070628650493,
+        "final_success": 500,
+        "per_seed_test_mean": [
+          85.16,
+          86.14,
+          91.45,
+          95.62,
+          92.64
+        ],
+        "per_seed_test_std": [
+          18.271683009509548,
+          33.879203060284645,
+          24.338190154569833,
+          22.746331572365687,
+          31.071697732824322
+        ],
+        "per_seed_final_mean": [
+          89.85,
+          89.15,
+          91.45,
+          95.62,
+          92.64
+        ],
+        "eval_swing_second_half": 0.060397664711810274,
+        "late_eval_sd": 25.7780830627814,
+        "seeds_fell_after_learning": 1,
+        "seeds_reached": 5,
+        "steps_to_learn": [
+          30000,
+          25000,
+          60000,
+          60000,
+          40000
+        ],
+        "seeds_learned": 5,
+        "mean_steps_to_learn": 43000.0,
+        "mean_q_last_quarter": -77.64387270556492,
+        "per_seed_mean_q_last_quarter": [
+          -73.82906681888961,
+          -73.25535927627065,
+          -78.33304778763359,
+          -80.6694348075511,
+          -82.1324548374796
+        ],
+        "updates": [
+          59001,
+          59001,
+          59001,
+          59001,
+          59001
+        ],
+        "time_per_1000_updates_s": 3.4098474092943056
+      },
+      "ddqn_check_baseline": {
+        "seeds": 5,
+        "train_time_s": 144.9348958015442,
+        "train_time_std": 12.680544898654052,
+        "test_mean_duration": 101.538,
+        "test_std_duration": 72.12201159146908,
+        "test_median_duration": 85.0,
+        "test_min_duration": 63,
+        "test_max_duration": 500,
+        "success": 488,
+        "episodes_tested": 500,
+        "final_test_mean_duration": 181.754,
+        "final_test_std_duration": 173.75404882764602,
+        "final_success": 388,
+        "per_seed_test_mean": [
+          123.95,
+          90.98,
+          89.96,
+          85.25,
+          117.55
+        ],
+        "per_seed_test_std": [
+          112.84887017600133,
+          36.205518916319924,
+          28.38764519998093,
+          12.308838287994526,
+          98.66786457606143
+        ],
+        "per_seed_final_mean": [
+          123.95,
+          86.75,
+          500.0,
+          80.52,
+          117.55
+        ],
+        "eval_swing_second_half": 0.3158153437210432,
+        "late_eval_sd": 147.2835412137992,
+        "seeds_fell_after_learning": 3,
+        "seeds_reached": 5,
+        "steps_to_learn": [
+          60000,
+          55000,
+          null,
+          60000,
+          60000
+        ],
+        "seeds_learned": 4,
+        "mean_steps_to_learn": 58750.0,
+        "mean_q_last_quarter": -45.52012283275424,
+        "per_seed_mean_q_last_quarter": [
+          -41.1219785031315,
+          -48.03239803731272,
+          -49.107349234368016,
+          -41.06366675284839,
+          -48.275221636110565
+        ],
+        "updates": [
+          59001,
+          59001,
+          59001,
+          59001,
+          59001
+        ],
+        "time_per_1000_updates_s": 2.456482022364777
+      }
+    },
+    "MountainCar-v0": {
+      "dqn_best": {
+        "seeds": 5,
+        "train_time_s": 308.19444303512574,
+        "train_time_std": 26.87126765684427,
+        "test_mean_duration": 127.746,
+        "test_std_duration": 27.824835740755056,
+        "test_median_duration": 130.0,
+        "test_min_duration": 83,
+        "test_max_duration": 200,
+        "success": 485,
+        "episodes_tested": 500,
+        "final_test_mean_duration": 151.846,
+        "final_test_std_duration": 33.483343381448634,
+        "final_success": 371,
+        "per_seed_test_mean": [
+          140.72,
+          129.77,
+          136.97,
+          108.22,
+          123.05
+        ],
+        "per_seed_test_std": [
+          34.95055936605307,
+          31.43273930156263,
+          17.45821010298593,
+          10.250443892827274,
+          24.3077662486704
+        ],
+        "per_seed_final_mean": [
+          150.6,
+          125.28,
+          136.97,
+          200.0,
+          146.38
+        ],
+        "eval_swing_second_half": 0.14483155578751497,
+        "late_eval_sd": null,
+        "seeds_fell_after_learning": 0,
+        "seeds_reached": 0,
+        "steps_to_learn": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "seeds_learned": 0,
+        "mean_steps_to_learn": null,
+        "mean_q_last_quarter": -62.86532082570538,
+        "per_seed_mean_q_last_quarter": [
+          -63.81941334835136,
+          -51.256054074479486,
+          -74.49125570228675,
+          -58.19993708954081,
+          -66.55994391386851
+        ],
+        "updates": [
+          59504,
+          59504,
+          59504,
+          59504,
+          59504
+        ],
+        "time_per_1000_updates_s": 5.179390344096627
+      },
+      "dqn_check_baseline": {
+        "seeds": 5,
+        "train_time_s": 354.80999503135683,
+        "train_time_std": 15.820092518488167,
+        "test_mean_duration": 115.584,
+        "test_std_duration": 29.164823743681357,
+        "test_median_duration": 105.0,
+        "test_min_duration": 83,
+        "test_max_duration": 200,
+        "success": 497,
+        "episodes_tested": 500,
+        "final_test_mean_duration": 128.466,
+        "final_test_std_duration": 34.28213593112308,
+        "final_success": 478,
+        "per_seed_test_mean": [
+          121.13,
+          98.86,
+          117.96,
+          139.28,
+          100.69
+        ],
+        "per_seed_test_std": [
+          23.840996204017987,
+          7.492689770703175,
+          32.03714094609567,
+          37.69829704376578,
+          9.024073359630892
+        ],
+        "per_seed_final_mean": [
+          142.0,
+          135.84,
+          117.96,
+          139.28,
+          107.25
+        ],
+        "eval_swing_second_half": 0.14413094111763197,
+        "late_eval_sd": 25.73745924737545,
+        "seeds_fell_after_learning": 1,
+        "seeds_reached": 3,
+        "steps_to_learn": [
+          null,
+          105000,
+          120000,
+          null,
+          120000
+        ],
+        "seeds_learned": 3,
+        "mean_steps_to_learn": 115000.0,
+        "mean_q_last_quarter": -36.52029917527616,
+        "per_seed_mean_q_last_quarter": [
+          -43.20852161214392,
+          -31.51207416150721,
+          -37.20433150373537,
+          -39.00319681902545,
+          -31.67337177996886
+        ],
+        "updates": [
+          59504,
+          59504,
+          59504,
+          59504,
+          59504
+        ],
+        "time_per_1000_updates_s": 5.962792333815488
+      },
+      "ddqn_best": {
+        "seeds": 5,
+        "train_time_s": 246.27376317977905,
+        "train_time_std": 51.44364103076651,
+        "test_mean_duration": 123.082,
+        "test_std_duration": 34.89331276906795,
+        "test_median_duration": 110.0,
+        "test_min_duration": 83,
+        "test_max_duration": 200,
+        "success": 455,
+        "episodes_tested": 500,
+        "final_test_mean_duration": 175.944,
+        "final_test_std_duration": 37.514275469479614,
+        "final_success": 157,
+        "per_seed_test_mean": [
+          107.48,
+          105.41,
+          128.82,
+          153.91,
+          119.79
+        ],
+        "per_seed_test_std": [
+          3.637251709739099,
+          9.435141758341523,
+          30.779012329832813,
+          48.90584729866154,
+          33.113228474432994
+        ],
+        "per_seed_final_mean": [
+          107.48,
+          172.24,
+          200.0,
+          200.0,
+          200.0
+        ],
+        "eval_swing_second_half": 0.14960230669360738,
+        "late_eval_sd": 18.356426629063513,
+        "seeds_fell_after_learning": 0,
+        "seeds_reached": 2,
+        "steps_to_learn": [
+          105000,
+          105000,
+          null,
+          null,
+          null
+        ],
+        "seeds_learned": 2,
+        "mean_steps_to_learn": 105000.0,
+        "mean_q_last_quarter": -62.195714428056746,
+        "per_seed_mean_q_last_quarter": [
+          -64.52085255444761,
+          -60.80032781208821,
+          -63.62695357922792,
+          -60.23075037848185,
+          -61.79968781603814
+        ],
+        "updates": [
+          59504,
+          59504,
+          59504,
+          59504,
+          59504
+        ],
+        "time_per_1000_updates_s": 4.138776606274857
+      },
+      "ddqn_check_baseline": {
+        "seeds": 5,
+        "train_time_s": 284.50783467292786,
+        "train_time_std": 58.42487876144542,
+        "test_mean_duration": 108.592,
+        "test_std_duration": 25.326538176387235,
+        "test_median_duration": 104.0,
+        "test_min_duration": 83,
+        "test_max_duration": 200,
+        "success": 482,
+        "episodes_tested": 500,
+        "final_test_mean_duration": 133.288,
+        "final_test_std_duration": 29.920111229739774,
+        "final_success": 466,
+        "per_seed_test_mean": [
+          110.87,
+          99.72,
+          134.96,
+          98.67,
+          98.74
+        ],
+        "per_seed_test_std": [
+          19.097463182318222,
+          8.294672989334781,
+          41.12515531885563,
+          7.367570834406685,
+          7.308378753184594
+        ],
+        "per_seed_final_mean": [
+          140.49,
+          126.37,
+          134.96,
+          154.3,
+          110.32
+        ],
+        "eval_swing_second_half": 0.14728623294626245,
+        "late_eval_sd": 14.357761553220929,
+        "seeds_fell_after_learning": 0,
+        "seeds_reached": 4,
+        "steps_to_learn": [
+          null,
+          85000,
+          null,
+          95000,
+          90000
+        ],
+        "seeds_learned": 3,
+        "mean_steps_to_learn": 90000.0,
+        "mean_q_last_quarter": -32.95619831487344,
+        "per_seed_mean_q_last_quarter": [
+          -36.26469113588068,
+          -29.610753765947177,
+          -35.886093432229764,
+          -32.518483681982445,
+          -30.500969558327103
+        ],
+        "updates": [
+          59504,
+          59504,
+          59504,
+          59504,
+          59504
+        ],
+        "time_per_1000_updates_s": 4.781322846748585
+      }
+    }
+  },
+  "baseline_10_seeds": {
+    "CartPole-v1": {
+      "dqn": {
+        "seeds": 10,
+        "train_time_s": 151.87553040981294,
+        "train_time_std": 13.776604248513003,
+        "test_mean_duration": 492.599,
+        "test_std_duration": 31.68444727307074,
+        "test_median_duration": 500.0,
+        "test_min_duration": 12,
+        "test_max_duration": 500,
+        "success": 908,
+        "episodes_tested": 1000,
+        "final_test_mean_duration": 387.224,
+        "final_test_std_duration": 139.40212991199238,
+        "final_success": 546,
+        "per_seed_test_mean": [
+          496.91,
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          438.81,
+          490.27
+        ],
+        "per_seed_test_std": [
+          30.74511180659456,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          33.97166319154833,
+          68.1103303471654
+        ],
+        "per_seed_final_mean": [
+          250.33,
+          500.0,
+          225.9,
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          160.26,
+          438.81,
+          296.94
+        ],
+        "eval_swing_second_half": 0.295010558339159,
+        "late_eval_sd": 107.19382642661999,
+        "seeds_fell_after_learning": 5,
+        "seeds_reached": 9,
+        "steps_to_learn": [
+          30000,
+          60000,
+          null,
+          60000,
+          55000,
+          55000,
+          40000,
+          50000,
+          null,
+          null
+        ],
+        "seeds_learned": 7,
+        "mean_steps_to_learn": 50000.0,
+        "mean_q_last_quarter": 57.59799358741367,
+        "per_seed_mean_q_last_quarter": [
+          61.06762754463347,
+          58.42043772805615,
+          58.85034931434776,
+          57.17828985057413,
+          60.420760639131345,
+          54.83958815342944,
+          58.86772844033199,
+          56.52918072298106,
+          54.186465280775096,
+          55.61950819987623
+        ],
+        "updates": [
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001
+        ],
+        "time_per_1000_updates_s": 2.5741179032527066,
+        "seed_mean_std": 19.150541303634792,
+        "mean_q_at_steps": {
+          "10000": 16.488052706660792,
+          "20000": 31.22955834508553,
+          "60000": 62.99964396769393
+        },
+        "per_seed_success": [
+          99,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          11,
+          98
+        ],
+        "per_seed_final_success": [
+          0,
+          100,
+          0,
+          100,
+          100,
+          100,
+          100,
+          0,
+          11,
+          35
+        ],
+        "seeds_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "time_seeds_0_4": 160.64229979515076,
+        "time_seeds_5_9": 143.1087610244751
+      },
+      "ddqn": {
+        "seeds": 10,
+        "train_time_s": 153.01170029640198,
+        "train_time_std": 16.596972361865053,
+        "test_mean_duration": 499.514,
+        "test_std_duration": 15.360983171659297,
+        "test_median_duration": 500.0,
+        "test_min_duration": 14,
+        "test_max_duration": 500,
+        "success": 999,
+        "episodes_tested": 1000,
+        "final_test_mean_duration": 378.177,
+        "final_test_std_duration": 159.15136088327992,
+        "final_success": 504,
+        "per_seed_test_mean": [
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          500.0,
+          495.14
+        ],
+        "per_seed_test_std": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          48.35638944338174
+        ],
+        "per_seed_final_mean": [
+          500.0,
+          23.5,
+          500.0,
+          398.29,
+          500.0,
+          320.33,
+          332.01,
+          261.02,
+          500.0,
+          446.62
+        ],
+        "eval_swing_second_half": 0.31070878639089294,
+        "late_eval_sd": 105.49352218107572,
+        "seeds_fell_after_learning": 6,
+        "seeds_reached": 10,
+        "steps_to_learn": [
+          55000,
+          40000,
+          55000,
+          null,
+          50000,
+          null,
+          null,
+          null,
+          60000,
+          null
+        ],
+        "seeds_learned": 5,
+        "mean_steps_to_learn": 52000.0,
+        "mean_q_last_quarter": 56.105971602028376,
+        "per_seed_mean_q_last_quarter": [
+          60.498666157088884,
+          64.64469939379224,
+          53.06023751078704,
+          53.433022422856,
+          54.964262280972655,
+          54.82150138060451,
+          55.81069902695547,
+          57.27738938496748,
+          57.23156918554107,
+          49.31766927671841
+        ],
+        "updates": [
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001
+        ],
+        "time_per_1000_updates_s": 2.5933746935882778,
+        "seed_mean_std": 1.5368669428418367,
+        "mean_q_at_steps": {
+          "10000": 16.26222576361172,
+          "20000": 30.52921443365159,
+          "60000": 61.21824790936942
+        },
+        "per_seed_success": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          99
+        ],
+        "per_seed_final_success": [
+          100,
+          0,
+          100,
+          43,
+          100,
+          10,
+          0,
+          18,
+          100,
+          33
+        ],
+        "seeds_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "time_seeds_0_4": 161.35466132164,
+        "time_seeds_5_9": 144.66873927116393
+      },
+      "tests": {
+        "welch_p": 0.2840672047125969,
+        "mann_whitney_p": 0.2795593530933159,
+        "paired_sign_flip_p": 0.25,
+        "paired_mean_diff": -6.914999999999997,
+        "levene_median_p": 0.269961935963651,
+        "levene_mean_p": 0.04398686602114403
+      }
+    },
+    "Acrobot-v1": {
+      "dqn": {
+        "seeds": 10,
+        "train_time_s": 156.03649048805238,
+        "train_time_std": 12.559776562993227,
+        "test_mean_duration": 108.615,
+        "test_std_duration": 93.74317455153734,
+        "test_median_duration": 83.0,
+        "test_min_duration": 62,
+        "test_max_duration": 500,
+        "success": 949,
+        "episodes_tested": 1000,
+        "final_test_mean_duration": 169.068,
+        "final_test_std_duration": 165.73530515855697,
+        "final_success": 803,
+        "per_seed_test_mean": [
+          83.88,
+          81.52,
+          83.88,
+          158.75,
+          234.58,
+          80.5,
+          89.75,
+          85.48,
+          92.3,
+          95.51
+        ],
+        "per_seed_test_std": [
+          18.95060948887924,
+          16.41431082927334,
+          25.0248996001982,
+          144.41075964068605,
+          191.30181285079343,
+          12.632893571941466,
+          45.11593399232692,
+          21.641848349898396,
+          18.40353226964867,
+          60.92708675129642
+        ],
+        "per_seed_final_mean": [
+          85.9,
+          81.52,
+          81.94,
+          500.0,
+          234.58,
+          79.76,
+          84.13,
+          353.95,
+          93.39,
+          95.51
+        ],
+        "eval_swing_second_half": 0.33135049883022005,
+        "late_eval_sd": 75.85313945937267,
+        "seeds_fell_after_learning": 4,
+        "seeds_reached": 8,
+        "steps_to_learn": [
+          45000,
+          40000,
+          55000,
+          null,
+          null,
+          55000,
+          45000,
+          null,
+          55000,
+          60000
+        ],
+        "seeds_learned": 7,
+        "mean_steps_to_learn": 50714.28571428572,
+        "mean_q_last_quarter": -44.157671549258936,
+        "per_seed_mean_q_last_quarter": [
+          -37.646437030036815,
+          -39.74820252872668,
+          -45.7773853445466,
+          -51.10116189750651,
+          -43.43857308436231,
+          -41.902788796510215,
+          -44.824565875378944,
+          -52.52947626301855,
+          -41.04202127540922,
+          -43.56610339709345
+        ],
+        "updates": [
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001
+        ],
+        "time_per_1000_updates_s": 2.6446414550270734,
+        "seed_mean_std": 49.953276891733765,
+        "mean_q_at_steps": {
+          "10000": -16.17747604219226,
+          "20000": -29.702758922491466,
+          "60000": -42.5425090169709
+        },
+        "per_seed_success": [
+          100,
+          100,
+          100,
+          86,
+          66,
+          100,
+          99,
+          100,
+          100,
+          98
+        ],
+        "per_seed_final_success": [
+          100,
+          100,
+          100,
+          0,
+          66,
+          100,
+          100,
+          39,
+          100,
+          98
+        ],
+        "seeds_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "time_seeds_0_4": 158.1293514251709,
+        "time_seeds_5_9": 153.94362955093385
+      },
+      "ddqn": {
+        "seeds": 10,
+        "train_time_s": 155.31077799797058,
+        "train_time_std": 15.495533328006472,
+        "test_mean_duration": 93.973,
+        "test_std_duration": 57.445559193030746,
+        "test_median_duration": 82.0,
+        "test_min_duration": 62,
+        "test_max_duration": 500,
+        "success": 986,
+        "episodes_tested": 1000,
+        "final_test_mean_duration": 174.922,
+        "final_test_std_duration": 171.47348458580993,
+        "final_success": 786,
+        "per_seed_test_mean": [
+          99.91,
+          83.39,
+          87.21,
+          80.65,
+          80.88,
+          123.95,
+          90.98,
+          89.96,
+          85.25,
+          117.55
+        ],
+        "per_seed_test_std": [
+          66.92579398109521,
+          16.342518165815207,
+          31.248454361776044,
+          15.198930883453611,
+          14.502606662252134,
+          112.84887017600133,
+          36.205518916319924,
+          28.38764519998093,
+          12.308838287994526,
+          98.66786457606143
+        ],
+        "per_seed_final_mean": [
+          500.0,
+          85.08,
+          93.84,
+          80.65,
+          80.88,
+          123.95,
+          86.75,
+          500.0,
+          80.52,
+          117.55
+        ],
+        "eval_swing_second_half": 0.2987766399649679,
+        "late_eval_sd": 122.82869176796069,
+        "seeds_fell_after_learning": 6,
+        "seeds_reached": 10,
+        "steps_to_learn": [
+          null,
+          60000,
+          40000,
+          35000,
+          25000,
+          60000,
+          55000,
+          null,
+          60000,
+          60000
+        ],
+        "seeds_learned": 8,
+        "mean_steps_to_learn": 49375.0,
+        "mean_q_last_quarter": -44.9442550407709,
+        "per_seed_mean_q_last_quarter": [
+          -43.87973744965131,
+          -45.985246567735366,
+          -41.221387054279305,
+          -46.17409386466415,
+          -44.58147130760759,
+          -41.1219785031315,
+          -48.03239803731272,
+          -49.107349234368016,
+          -41.06366675284839,
+          -48.275221636110565
+        ],
+        "updates": [
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001,
+          59001
+        ],
+        "time_per_1000_updates_s": 2.632341451805403,
+        "seed_mean_std": 15.266387952332114,
+        "mean_q_at_steps": {
+          "10000": -16.323087201075964,
+          "20000": -30.544121597880224,
+          "60000": -42.816417479142736
+        },
+        "per_seed_success": [
+          98,
+          100,
+          100,
+          100,
+          100,
+          93,
+          100,
+          100,
+          100,
+          95
+        ],
+        "per_seed_final_success": [
+          0,
+          100,
+          98,
+          100,
+          100,
+          93,
+          100,
+          0,
+          100,
+          95
+        ],
+        "seeds_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "time_seeds_0_4": 165.68666019439698,
+        "time_seeds_5_9": 144.9348958015442
+      },
+      "tests": {
+        "welch_p": 0.3949290473278374,
+        "mann_whitney_p": 0.969838641404833,
+        "paired_sign_flip_p": 0.53125,
+        "paired_mean_diff": 14.642000000000005,
+        "levene_median_p": 0.34389734095233987,
+        "levene_mean_p": 0.046726226783597564
+      }
+    },
+    "MountainCar-v0": {
+      "dqn": {
+        "seeds": 10,
+        "train_time_s": 373.32823076248167,
+        "train_time_std": 22.32351955279574,
+        "test_mean_duration": 125.411,
+        "test_std_duration": 39.9271346204558,
+        "test_median_duration": 105.0,
+        "test_min_duration": 83,
+        "test_max_duration": 200,
+        "success": 847,
+        "episodes_tested": 1000,
+        "final_test_mean_duration": 132.7,
+        "final_test_std_duration": 40.42454699808026,
+        "final_success": 828,
+        "per_seed_test_mean": [
+          102.56,
+          100.04,
+          107.45,
+          166.14,
+          200.0,
+          121.13,
+          98.86,
+          117.96,
+          139.28,
+          100.69
+        ],
+        "per_seed_test_std": [
+          6.956033352421478,
+          6.913638694638302,
+          17.841174288706448,
+          45.61425654332207,
+          0.0,
+          23.840996204017987,
+          7.492689770703175,
+          32.03714094609567,
+          37.69829704376578,
+          9.024073359630892
+        ],
+        "per_seed_final_mean": [
+          109.04,
+          102.04,
+          107.45,
+          166.14,
+          200.0,
+          142.0,
+          135.84,
+          117.96,
+          139.28,
+          107.25
+        ],
+        "eval_swing_second_half": 0.13700566030268208,
+        "late_eval_sd": 19.488086042053155,
+        "seeds_fell_after_learning": 1,
+        "seeds_reached": 6,
+        "steps_to_learn": [
+          110000,
+          105000,
+          90000,
+          null,
+          null,
+          null,
+          105000,
+          120000,
+          null,
+          120000
+        ],
+        "seeds_learned": 6,
+        "mean_steps_to_learn": 108333.33333333333,
+        "mean_q_last_quarter": -37.49847366689234,
+        "per_seed_mean_q_last_quarter": [
+          -33.6976870129359,
+          -33.92037302161348,
+          -32.12636259252273,
+          -44.622647191162855,
+          -48.01617097430759,
+          -43.20852161214392,
+          -31.51207416150721,
+          -37.20433150373537,
+          -39.00319681902545,
+          -31.67337177996886
+        ],
+        "updates": [
+          59504,
+          59504,
+          59504,
+          59504,
+          59504,
+          59504,
+          59504,
+          59504,
+          59504,
+          59504
+        ],
+        "time_per_1000_updates_s": 6.274002264763405,
+        "seed_mean_std": 33.818306498765494,
+        "mean_q_at_steps": {
+          "10000": -13.111707834097055,
+          "20000": -23.747372989361104,
+          "120000": -35.21278631391979
+        },
+        "per_seed_success": [
+          100,
+          100,
+          100,
+          50,
+          0,
+          100,
+          100,
+          97,
+          100,
+          100
+        ],
+        "per_seed_final_success": [
+          100,
+          100,
+          100,
+          50,
+          0,
+          91,
+          90,
+          97,
+          100,
+          100
+        ],
+        "seeds_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "time_seeds_0_4": 391.84646649360656,
+        "time_seeds_5_9": 354.80999503135683
+      },
+      "ddqn": {
+        "seeds": 10,
+        "train_time_s": 364.25842955112455,
+        "train_time_std": 92.95624277992631,
+        "test_mean_duration": 105.455,
+        "test_std_duration": 20.228988481879167,
+        "test_median_duration": 104.0,
+        "test_min_duration": 83,
+        "test_max_duration": 200,
+        "success": 982,
+        "episodes_tested": 1000,
+        "final_test_mean_duration": 129.598,
+        "final_test_std_duration": 31.57524973772971,
+        "final_success": 923,
+        "per_seed_test_mean": [
+          107.3,
+          100.27,
+          101.09,
+          98.49,
+          104.44,
+          110.87,
+          99.72,
+          134.96,
+          98.67,
+          98.74
+        ],
+        "per_seed_test_std": [
+          21.82361106691558,
+          7.141225385044223,
+          8.364323044933164,
+          7.854291820399851,
+          8.828725842385184,
+          19.097463182318222,
+          8.294672989334781,
+          41.12515531885563,
+          7.367570834406685,
+          7.308378753184594
+        ],
+        "per_seed_final_mean": [
+          142.58,
+          131.41,
+          114.62,
+          136.49,
+          104.44,
+          140.49,
+          126.37,
+          134.96,
+          154.3,
+          110.32
+        ],
+        "eval_swing_second_half": 0.14933928886728504,
+        "late_eval_sd": 15.91849501869122,
+        "seeds_fell_after_learning": 1,
+        "seeds_reached": 9,
+        "steps_to_learn": [
+          95000,
+          90000,
+          105000,
+          90000,
+          120000,
+          null,
+          85000,
+          null,
+          95000,
+          90000
+        ],
+        "seeds_learned": 8,
+        "mean_steps_to_learn": 96250.0,
+        "mean_q_last_quarter": -32.43678014784569,
+        "per_seed_mean_q_last_quarter": [
+          -32.13872995866516,
+          -29.778402296778275,
+          -32.286420045538364,
+          -28.752615013216154,
+          -36.63064258989178,
+          -36.26469113588068,
+          -29.610753765947177,
+          -35.886093432229764,
+          -32.518483681982445,
+          -30.500969558327103
+        ],
+        "updates": [
+          59504,
+          59504,
+          59504,
+          59504,
+          59504,
+          59504,
+          59504,
+          59504,
+          59504,
+          59504
+        ],
+        "time_per_1000_updates_s": 6.12157887790946,
+        "seed_mean_std": 11.169242737685193,
+        "mean_q_at_steps": {
+          "10000": -13.168868057544415,
+          "20000": -23.806461664935092,
+          "120000": -30.99800092924209
+        },
+        "per_seed_success": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          82,
+          100,
+          100
+        ],
+        "per_seed_final_success": [
+          65,
+          97,
+          100,
+          95,
+          100,
+          100,
+          100,
+          82,
+          85,
+          99
+        ],
+        "seeds_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "time_seeds_0_4": 444.0090244293213,
+        "time_seeds_5_9": 284.50783467292786
+      },
+      "tests": {
+        "welch_p": 0.10422235668005138,
+        "mann_whitney_p": 0.07566157214388704,
+        "paired_sign_flip_p": 0.140625,
+        "paired_mean_diff": 19.956,
+        "levene_median_p": 0.07283483168196694,
+        "levene_mean_p": 0.014465995356855789
+      }
+    }
+  },
+  "mountaincar_cartpole_setup": {
+    "seeds": 5,
+    "train_time_s": 279.94540014266965,
+    "train_time_std": 33.751579240326684,
+    "test_mean_duration": 165.512,
+    "test_std_duration": 44.363970246135544,
+    "test_median_duration": 200.0,
+    "test_min_duration": 83,
+    "test_max_duration": 200,
+    "success": 200,
+    "episodes_tested": 500,
+    "final_test_mean_duration": 165.512,
+    "final_test_std_duration": 44.363970246135544,
+    "final_success": 200,
+    "per_seed_test_mean": [
+      200.0,
+      200.0,
+      124.62,
+      102.94,
+      200.0
+    ],
+    "per_seed_test_std": [
+      0.0,
+      0.0,
+      25.08297430529322,
+      7.481737766054088,
+      0.0
+    ],
+    "per_seed_final_mean": [
+      200.0,
+      200.0,
+      124.62,
+      102.94,
+      200.0
+    ],
+    "eval_swing_second_half": 0.06237519890685643,
+    "late_eval_sd": null,
+    "seeds_fell_after_learning": 0,
+    "seeds_reached": 1,
+    "steps_to_learn": [
+      null,
+      null,
+      null,
+      120000,
+      null
+    ],
+    "seeds_learned": 1,
+    "mean_steps_to_learn": 120000.0,
+    "mean_q_last_quarter": -85.08448028919068,
+    "per_seed_mean_q_last_quarter": [
+      -87.30901876831054,
+      -87.45094306310018,
+      -80.10270855995458,
+      -83.10413675450883,
+      -87.45559430007934
+    ],
+    "updates": [
+      119001,
+      119001,
+      119001,
+      119001,
+      119001
+    ],
+    "time_per_1000_updates_s": 2.3524625855469252,
+    "train_episodes": [
+      600,
+      600,
+      645,
+      620,
+      600
+    ],
+    "train_episodes_at_flag": [
+      0,
+      0,
+      133,
+      89,
+      0
+    ]
+  },
+  "mountaincar_baseline_dqn": {
+    "seeds": 5,
+    "train_time_s": 391.84646649360656,
+    "train_time_std": 3.6981032945038446,
+    "test_mean_duration": 135.238,
+    "test_std_duration": 46.310099935111346,
+    "test_median_duration": 107.0,
+    "test_min_duration": 83,
+    "test_max_duration": 200,
+    "success": 350,
+    "episodes_tested": 500,
+    "final_test_mean_duration": 136.934,
+    "final_test_std_duration": 45.35603205748933,
+    "final_success": 350,
+    "per_seed_test_mean": [
+      102.56,
+      100.04,
+      107.45,
+      166.14,
+      200.0
+    ],
+    "per_seed_test_std": [
+      6.956033352421478,
+      6.913638694638302,
+      17.841174288706448,
+      45.61425654332207,
+      0.0
+    ],
+    "per_seed_final_mean": [
+      109.04,
+      102.04,
+      107.45,
+      166.14,
+      200.0
+    ],
+    "eval_swing_second_half": 0.1298803794877322,
+    "late_eval_sd": 13.23871283673086,
+    "seeds_fell_after_learning": 0,
+    "seeds_reached": 3,
+    "steps_to_learn": [
+      110000,
+      105000,
+      90000,
+      null,
+      null
+    ],
+    "seeds_learned": 3,
+    "mean_steps_to_learn": 101666.66666666667,
+    "mean_q_last_quarter": -38.47664815850851,
+    "per_seed_mean_q_last_quarter": [
+      -33.6976870129359,
+      -33.92037302161348,
+      -32.12636259252273,
+      -44.622647191162855,
+      -48.01617097430759
+    ],
+    "updates": [
+      59504,
+      59504,
+      59504,
+      59504,
+      59504
+    ],
+    "time_per_1000_updates_s": 6.585212195711323,
+    "train_episodes": [
+      705,
+      705,
+      735,
+      624,
+      600
+    ],
+    "train_episodes_at_flag": [
+      346,
+      340,
+      423,
+      105,
+      1
+    ]
+  }
+}

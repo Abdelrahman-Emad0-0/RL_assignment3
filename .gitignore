@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# raw wandb offline runs, they are uploaded with scripts/wandb_report.py
+results/wandb/
+results/old_checks/
+results/experiments.log
+# trained weights, can be made again with the scripts
+results/runs/*.pt
+# the baseline weights are kept so scripts/overestimation.py can be run again without training
+!results/runs/*-baseline-s*.pt
+
+# report sources, only the pdf goes to github
+report/*
+!report/Assignment3_Report.pdf
+results/runs_v1/
+videos/manual/
+
+# local only: grading reports and bundles, scratch folders
+Grading/
+_to_delete/
+_transfer/
